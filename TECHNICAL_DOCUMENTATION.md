@@ -44,9 +44,9 @@ if __name__ == '__main__':
 
 ### Artificial Analysis 排行榜
 
-`ArtificialAnalysisFetcher` 讀取官方 Intelligence Index 與 Coding Agent Index 頁面。解析 `<script>` 中 Next.js Flight 的 JSON 字串，依傳輸順序串接，再解析資料記錄及跨記錄參照；不執行頁面 JavaScript。
+`ArtificialAnalysisFetcher` 讀取官方模型排行榜（`/leaderboards/models`）和 Coding Agent Index 頁面。Intelligence Index 項目的連結指向官方指數評測頁。抓取器解析 `<script>` 中 Next.js Flight 的 JSON 字串，依傳輸順序串接，再解析資料記錄及跨記錄參照。整個流程只讀取資料。
 
-- Intelligence：讀取頁面 `manifest` 的官方 `/data/<hex>.txt` 檔案及公開解碼參數，依官方前端格式使用 AES-256-GCM 解碼（nonce 為 key 的 SHA-256 前 12 bytes），再 gzip 解壓及解析 JSON。使用完整 `models` 的 `intelligenceIndex`，不使用只有預設項目的 `initialModels` 作為成功結果。資料路徑固定在官方網域並驗證格式。
+- Intelligence 榜單從模型排行榜的 `manifest` 取得官方 `/data/<hex>.txt` 路徑及公開解碼參數。抓取器驗證路徑格式並從官方網域下載檔案，使用 AES-256-GCM 解碼（nonce 為 key 的 SHA-256 前 12 bytes），再 gzip 解壓及解析 JSON。完整模型清單可直接放在 JSON 根層，亦可放在物件的 `models` 欄位。抓取器讀取完整清單中有 `intelligenceIndex` 分數的項目。下載或解析失敗時會使用快取回退。
 - Coding Agent：使用完整 `benchmarkRows`，僅納入 `isRouter == false` 的項目，再以 `indexScore × 100` 排序；不依 `isDefault` 過濾，保留 `displayLabel` 的代理名稱、模型名稱與設定。Router 標記缺失時判為解析失敗。
 - 保留官方原始分數精度排序；原始分數相同時同名次，下一名跳號。介面顯示一位小數，所以顯示值相同不一定同名次。
 - 不套用新聞當天／24 小時篩選、每來源 15 篇上限或預設模型篩選。納入所有有該指數官方分數的項目；缺少分數的模型不列入，也不當作零分。
@@ -58,7 +58,7 @@ if __name__ == '__main__':
 
 前端 `renderRanking()` 使用原生 `<details>` 建立兩個整行、可鍵盤展開的項目，表格支援水平捲動；名稱與時間經 HTML escaping，官方連結使用現有 URL 驗證。來源、分類及標題搜尋沿用原有流程。
 
-2026-11-07 驗證：Intelligence Index 維持 109 項；Coding Agent Index 排除 4 個 Router 組合後為 29 項，保留不同推理設定。數量隨官方資料改變，不作固定上限。Router 篩選、排序及快取範圍檢查通過。尚未完成實際瀏覽器版面及互動驗證，也未執行整輪新聞抓取。
+2026-12-13 單獨執行排行榜抓取器，Intelligence Index 取得 187 項，Coding Agent Index 排除 Router models 後取得 49 項。數量隨官方資料改變。新舊完整資料格式、未評分項目、同分排序及抓取失敗回退均通過本機檢查。本次驗證範圍為排行榜抓取器。
 
 ### Article
 

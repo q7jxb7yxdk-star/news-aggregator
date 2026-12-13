@@ -1235,6 +1235,7 @@ class RankingArticle(Article):
 
 class ArtificialAnalysisFetcher:
     SOURCE = 'Artificial Analysis'
+    MODEL_LEADERBOARD_URL = 'https://artificialanalysis.ai/leaderboards/models'
     CODING_SCOPE = '全部有官方分數的代理／模型組合及設定（不包括 Router models）'
     BOARDS = (
         ('Artificial Analysis Intelligence Index',
@@ -1302,9 +1303,10 @@ class ArtificialAnalysisFetcher:
             payload = json.loads(gzip.decompress(AESGCM(key).decrypt(nonce, content, None)))
         except (InvalidTag, OSError, EOFError, zlib.error) as error:
             raise ValueError('官方完整模型資料解碼失敗') from error
-        if not isinstance(payload, dict) or not isinstance(payload.get('models'), list):
+        models = payload.get('models') if isinstance(payload, dict) else payload
+        if not isinstance(models, list):
             raise ValueError('官方完整模型資料無效')
-        return payload['models']
+        return models
 
     @classmethod
     def parse(cls, html, collection, score_key, full_models=None):
@@ -1380,7 +1382,8 @@ class ArtificialAnalysisFetcher:
         articles = []
         for title, link, collection, score_key in self.BOARDS:
             try:
-                response = requests.get(link, headers=REQUEST_HEADERS, timeout=REQUEST_TIMEOUT)
+                data_url = self.MODEL_LEADERBOARD_URL if score_key == 'intelligenceIndex' else link
+                response = requests.get(data_url, headers=REQUEST_HEADERS, timeout=REQUEST_TIMEOUT)
                 response.raise_for_status()
                 full_models = None
                 if score_key == 'intelligenceIndex':
