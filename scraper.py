@@ -19,7 +19,7 @@ from typing import List, Optional                   # 用來標註變數類型�
 from dataclasses import dataclass, asdict           # 用來建立資料結構
 from pathlib import Path                            # 處理檔案路徑
 import logging                                      # 記錄程式執行過程
-from urllib.parse import urljoin, urlparse          # 處理網址
+from urllib.parse import urldefrag, urljoin, urlparse  # 處理網址
 import time                                         # 處理時間延遲
 import re                                           # 用來比對文字格式
 import calendar                                     # 處理 RSS UTC 時間
@@ -1242,7 +1242,7 @@ class ArtificialAnalysisFetcher:
          'https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index',
          'initialModels', 'intelligenceIndex'),
         ('Artificial Analysis Coding Agent Index',
-         'https://artificialanalysis.ai/agents/coding-agents',
+         'https://artificialanalysis.ai/agents/coding-agents#coding-agents-index',
          'benchmarkRows', 'indexScore'),
     )
 
@@ -1381,8 +1381,9 @@ class ArtificialAnalysisFetcher:
             previous = []
         articles = []
         for title, link, collection, score_key in self.BOARDS:
+            page_url = urldefrag(link).url
             try:
-                data_url = self.MODEL_LEADERBOARD_URL if score_key == 'intelligenceIndex' else link
+                data_url = self.MODEL_LEADERBOARD_URL if score_key == 'intelligenceIndex' else page_url
                 response = requests.get(data_url, headers=REQUEST_HEADERS, timeout=REQUEST_TIMEOUT)
                 response.raise_for_status()
                 full_models = None
@@ -1399,7 +1400,8 @@ class ArtificialAnalysisFetcher:
                     ImportError, OSError) as error:
                 logger.warning('%s 更新失敗：%s', title, error)
                 old = next((item for item in previous if isinstance(item, dict)
-                            and item.get('source') == self.SOURCE and item.get('link') == link
+                            and item.get('source') == self.SOURCE
+                            and isinstance(item.get('link'), str) and urldefrag(item['link']).url == page_url
                             and isinstance(item.get('rankings'), list) and item['rankings']
                             and (score_key != 'indexScore'
                                  or item.get('ranking_scope') == self.CODING_SCOPE)

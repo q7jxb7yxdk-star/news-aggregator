@@ -95,7 +95,7 @@ http://localhost:8000
 | E-zone | 科技 | `https://ezone.hk/srae001/科技焦點/` | 當天 |
 | NewMobileLife | 科技 | `https://www.newmobilelife.com/最新文章/` | 當天 |
 | Unwire.hk | 科技 | `https://unwire.hk` | 當天最新文章 |
-| Artificial Analysis | 科技 | [Intelligence Index](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)、[Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents) | 全部有官方分數的模型及設定，隨現有抓取流程更新；Coding Agent 不包括 Router models |
+| Artificial Analysis | 科技 | [Intelligence Index](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index)、[Coding Agent Index](https://artificialanalysis.ai/agents/coding-agents#coding-agents-index) | 全部有官方分數的模型及設定，隨現有抓取流程更新；Coding Agent 不包括 Router models |
 | FlyDayhk | 旅遊 | `https://flyday.hk/feed/` | RSS，機票相關內容；主來源 403 時改用 Google RSS 備用來源 |
 | MeetHK | 旅遊 | `https://www.meethk.com/category/flight/` | 機票相關內容 |
 

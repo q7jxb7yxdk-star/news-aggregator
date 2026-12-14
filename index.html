@@ -686,27 +686,53 @@
             });
         }
 
-        /**
-         * 顯示新聞
-         * @param {Array} newsArray - 要顯示的新聞陣列
-         */
+        function formatRankingScores(rows) {
+            const groups = new Map();
+            const labels = new Map();
+
+            for (const { score } of rows) {
+                if (labels.has(score)) continue;
+
+                // Tiny values can use scientific notation, but truncate to zero at four places.
+                const [integer, fraction = ''] = String(score < 0.0001 ? 0 : score).split('.');
+                const label = `${integer}.${fraction.padEnd(4, '0').slice(0, 4)}`;
+                const prefix = label.slice(0, -2);
+                labels.set(score, label);
+                if (!groups.has(prefix)) groups.set(prefix, []);
+                groups.get(prefix).push(score);
+            }
+
+            for (const [prefix, scores] of groups) {
+                const thirdPlace = new Set(scores.map(score => labels.get(score).slice(0, -1)));
+                for (const score of scores) {
+                    if (scores.length === 1) {
+                        labels.set(score, prefix);
+                    } else if (thirdPlace.size === scores.length) {
+                        labels.set(score, labels.get(score).slice(0, -1));
+                    }
+                }
+            }
+            return labels;
+        }
+
         function renderRanking(item, link) {
             const rows = Array.isArray(item.rankings) ? item.rankings.filter(row => row
                 && typeof row.name === 'string' && Number.isFinite(row.score)
                 && row.score >= 0 && row.score <= 100 && Number.isInteger(row.rank) && row.rank > 0) : [];
+            const scoreLabels = formatRankingScores(rows);
             const warning = item.stale || item.ranking_status === 'stale'
                 ? '更新失敗，顯示上次成功取得的排名。'
                 : !rows.length ? '暫時無法取得官方排名，請稍後再試。' : '';
             const table = rows.length ? `<div class="ranking-table-wrap"><table class="ranking-table">
                 <caption class="ranking-note">${escapeHtml(item.ranking_scope || '收錄範圍未確認')}（${rows.length} 項）</caption>
                 <thead><tr><th scope="col">名次</th><th scope="col">模型／代理及評測設定</th><th scope="col">分數</th></tr></thead>
-                <tbody>${rows.map(row => `<tr><td>${row.rank}</td><td>${escapeHtml(row.name)}</td><td>${row.score.toFixed(1)}</td></tr>`).join('')}</tbody>
+                <tbody>${rows.map(row => `<tr><td>${row.rank}</td><td>${escapeHtml(row.name)}</td><td>${scoreLabels.get(row.score)}</td></tr>`).join('')}</tbody>
                 </table></div>` : '';
             return `<div class="news-card ranking-card" data-category="科技" data-source="Artificial Analysis">
                 <details><summary>${highlightSearchTerm(item.title, currentFilters.search)}${rows.length ? ` · ${rows.length} 項` : ''}</summary>
                     ${warning ? `<p class="ranking-note ranking-warning" role="status">${warning}</p>` : ''}
                     ${table}
-                    <p class="ranking-note">${rows.length ? `資料擷取時間（香港）：${escapeHtml(item.scraped_at || '未知')}<br>` : ''}按官方原始分數由高至低排序，顯示至小數一位。
+                    <p class="ranking-note">${rows.length ? `資料擷取時間（香港）：${escapeHtml(item.scraped_at || '未知')}<br>` : ''}按官方原始分數由高至低排序。分數直接截取至小數兩位，顯示相同時最多加至四位。
                     <a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">查看官方榜單</a></p>
                 </details>
                 <div class="news-meta"><span class="badge">科技</span><span class="source-tag">📊 Artificial Analysis</span>
@@ -714,6 +740,10 @@
             </div>`;
         }
 
+        /**
+         * 顯示新聞
+         * @param {Array} newsArray - 要顯示的新聞陣列
+         */
         function displayNews(newsArray) {
             const container = document.getElementById('newsContainer');
             
