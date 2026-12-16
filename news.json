@@ -1,13 +1,189 @@
 {
-  "update_time": "2026-12-16 14:36:22",
-  "total": 185,
+  "update_time": "2026-12-17 02:00:06",
+  "total": 114,
   "news": [
+    {
+      "title": "名宿艾夫拿寧願曼聯降班",
+      "link": "https://sports.now.com/home/news/details?id=39889083653",
+      "published_at": "2026-12-16T23:02:29+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "馬倫意甲單年入波新紀錄在望",
+      "link": "https://sports.now.com/home/news/details?id=39889083652",
+      "published_at": "2026-12-16T23:00:23+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "哈比奧讚嘆摩迪長青：唔知點解釋",
+      "link": "https://sports.now.com/home/news/details?id=39889083651",
+      "published_at": "2026-12-16T22:17:54+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "添巴續約兵工廠至2031年",
+      "link": "https://sports.now.com/home/news/details?id=39889083650",
+      "published_at": "2026-12-16T22:15:26+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "紐卡素計劃建新主場",
+      "link": "https://sports.now.com/home/news/details?id=39887303199",
+      "published_at": "2026-12-16T22:13:12+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "羅利斯表忠：我永遠支持曼聯",
+      "link": "https://sports.now.com/home/news/details?id=39888300307",
+      "published_at": "2026-12-16T22:10:57+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "巴塞作客大勝前隊巴遭「熱烈歡迎」",
+      "link": "https://sports.now.com/home/news/details?id=39887303197",
+      "published_at": "2026-12-16T17:32:18+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【英超金球】第15周",
+      "link": "https://sports.now.com/home/video#tvVideoId=202611272184776&type=england",
+      "published_at": "2026-12-16T17:14:49+08:00",
+      "scraped_at": "2026-12-17 01:59:43",
+      "observed_at": "2026-12-17T01:59:43.031015+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【英超神救】第15周",
+      "link": "https://sports.now.com/home/video#tvVideoId=202611272184777&type=england",
+      "published_at": "2026-12-16T17:14:44+08:00",
+      "scraped_at": "2026-12-17 01:59:43",
+      "observed_at": "2026-12-17T01:59:43.031015+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【西甲精華】5大金球 - 第16周",
+      "link": "https://sports.now.com/home/video#tvVideoId=202611272184781&type=spain",
+      "published_at": "2026-12-16T17:14:39+08:00",
+      "scraped_at": "2026-12-17 01:59:43",
+      "observed_at": "2026-12-17T01:59:43.031015+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【西甲精華】5大撲救 - 第16周",
+      "link": "https://sports.now.com/home/video#tvVideoId=202611272184780&type=spain",
+      "published_at": "2026-12-16T17:14:34+08:00",
+      "scraped_at": "2026-12-17 01:59:43",
+      "observed_at": "2026-12-17T01:59:43.031015+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "上一圈神勇 馬馬達舒韋利擋「茅」",
+      "link": "https://sports.now.com/home/news/details?id=39887303196",
+      "published_at": "2026-12-16T17:14:27+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "簡尼毋須拐杖出席拜仁聚餐：復康進展良好",
+      "link": "https://sports.now.com/home/news/details?id=39887303195",
+      "published_at": "2026-12-16T17:07:12+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【英超戰將】艾利亞治安達臣鬥車好表現",
+      "link": "https://sports.now.com/home/video#tvVideoId=202612152189125&type=england",
+      "published_at": "2026-12-16T16:09:14+08:00",
+      "scraped_at": "2026-12-17 01:59:43",
+      "observed_at": "2026-12-17T01:59:43.031015+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【英超戰將】摩根羅渣士上車後入球",
+      "link": "https://sports.now.com/home/video#tvVideoId=202612152189129&type=england",
+      "published_at": "2026-12-16T16:09:10+08:00",
+      "scraped_at": "2026-12-17 01:59:43",
+      "observed_at": "2026-12-17T01:59:43.031015+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【足球芝道】同隊球員相撞獲治療 強制離場1分鐘慘變9打11？",
+      "link": "https://sports.now.com/home/news/details?id=39888300304",
+      "published_at": "2026-12-16T14:55:59+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
     {
       "title": "【資料庫】巴塞11連勝 年終破費力克紀錄？",
       "link": "https://sports.now.com/home/news/details?id=39887303192",
       "published_at": "2026-12-16T12:46:59+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -17,8 +193,8 @@
       "title": "曼聯名宿狠批後輩：幫我哋擦鞋都唔配",
       "link": "https://sports.now.com/home/news/details?id=39887303191",
       "published_at": "2026-12-16T12:39:47+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -28,8 +204,8 @@
       "title": "簡些路疑因「眼鏡」手勢被逐 費力克：他已道歉",
       "link": "https://sports.now.com/home/news/details?id=39888300302",
       "published_at": "2026-12-16T11:42:00+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -39,8 +215,8 @@
       "title": "PSG撼馬美洛迪日落爭衛冕洲際盃",
       "link": "https://sports.now.com/home/news/details?id=39887303189",
       "published_at": "2026-12-16T11:12:13+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -50,8 +226,8 @@
       "title": "賀蘭豪宅擬加建鐵閘……為了種菜",
       "link": "https://sports.now.com/home/news/details?id=39887303188",
       "published_at": "2026-12-16T10:32:59+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -61,8 +237,8 @@
       "title": "韋伯：球證知錯 曼城對阿仙奴應獲12碼",
       "link": "https://sports.now.com/home/news/details?id=39887303187",
       "published_at": "2026-12-16T10:24:04+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -72,8 +248,8 @@
       "title": "紅人柏斯：現階段留效科木係最好",
       "link": "https://sports.now.com/home/news/details?id=39888300300",
       "published_at": "2026-12-16T07:34:58+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -83,8 +259,8 @@
       "title": "賀蘭潮Look捧場變身Disco Stu？",
       "link": "https://sports.now.com/home/news/details?id=39887303186",
       "published_at": "2026-12-16T07:25:32+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -94,8 +270,8 @@
       "title": "「入球」僅次賀蘭 卓基正選打「虎」？",
       "link": "https://sports.now.com/home/news/details?id=39887303185",
       "published_at": "2026-12-16T07:23:20+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -105,8 +281,8 @@
       "title": "簡些路3助攻兼領紅 巴塞「薩」敵晉級",
       "link": "https://sports.now.com/home/news/details?id=39885391799",
       "published_at": "2026-12-16T07:21:04+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -116,8 +292,8 @@
       "title": "美斯得獎感言：團體比個人榮譽重",
       "link": "https://sports.now.com/home/news/details?id=39885391797",
       "published_at": "2026-12-16T06:50:06+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -127,8 +303,8 @@
       "title": "卓基1+3 曼城炒巴拉福特5蛋闖4強",
       "link": "https://sports.now.com/home/news/details?id=39885391796",
       "published_at": "2026-12-16T06:47:46+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -138,8 +314,8 @@
       "title": "KDB又傷 意盃鬥費倫天拿或缺陣",
       "link": "https://sports.now.com/home/news/details?id=39885391795",
       "published_at": "2026-12-16T06:45:14+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -149,836 +325,285 @@
       "title": "美斯3膺美職MVP史上第1人",
       "link": "https://sports.now.com/home/news/details?id=39887303184",
       "published_at": "2026-12-16T06:42:18+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
+      "scraped_at": "2026-12-17 01:59:50",
+      "observed_at": "2026-12-17T01:59:50.985835+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
       "category": "足球"
     },
     {
-      "title": "彭馬愛滿瀉送病童聖誕禮物",
-      "link": "https://sports.now.com/home/news/details?id=39887303183",
-      "published_at": "2026-12-15T22:48:35+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "近11場不勝 雲邦賀斯「分飛燕」",
-      "link": "https://sports.now.com/home/news/details?id=39885391794",
-      "published_at": "2026-12-15T22:21:20+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "朗尼點名4魔將不值留隊",
-      "link": "https://sports.now.com/home/news/details?id=39885391792",
-      "published_at": "2026-12-15T22:17:08+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "「划！」當選挪威年度關鍵字",
-      "link": "https://sports.now.com/home/news/details?id=39887303182",
-      "published_at": "2026-12-15T22:14:39+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "【英超‧波圓】「賓」向未來",
-      "link": "https://sports.now.com/home/news/details?id=39885391791",
-      "published_at": "2026-12-15T18:12:29+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "【子談西甲】毛公仔雨",
-      "link": "https://sports.now.com/home/news/details?id=39885391790",
-      "published_at": "2026-12-15T18:09:57+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "名宿簡尼告誡埃碧：紐亞接班人唔易做",
-      "link": "https://sports.now.com/home/news/details?id=39887303181",
-      "published_at": "2026-12-15T18:07:24+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "【英超重溫】紅魔屢誤戎機徒勞無「宮」",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612152189128&type=england",
-      "published_at": "2026-12-15T17:59:46+08:00",
-      "scraped_at": "2026-12-16 14:35:52",
-      "observed_at": "2026-12-16T14:35:52.521187+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "【英超戰將】基拿靴面對富咸23攻門保不失",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612152189126&type=england",
-      "published_at": "2026-12-15T17:59:41+08:00",
-      "scraped_at": "2026-12-16 14:35:52",
-      "observed_at": "2026-12-16T14:35:52.521187+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "麥般尼戴奧哈拉頭套慶祝入波：唔明點解罰牌",
-      "link": "https://sports.now.com/home/news/details?id=39887303180",
-      "published_at": "2026-12-15T17:59:35+08:00",
-      "scraped_at": "2026-12-16 14:36:01",
-      "observed_at": "2026-12-16T14:36:01.183556+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "天文台：周六冷鋒來襲一日急跌9度　下周初早晚寒冷低見11度",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b222eeae4b076e7d5731217.html",
+      "title": "天文台：今日多雲有一兩陣雨　市區最低約17℃",
+      "link": "https://www.dotdotnews.com/a/202612/17/AP6b22ad6ae4b076e7d5731d01.html",
       "source": "點新聞-港聞",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:55"
     },
     {
-      "title": "eClass料周五可恢復服務　教育局：用雲端校管系統支援學校",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b222bd7e4b076e7d573118e.html",
-      "source": "點新聞-港聞",
+      "title": "王毅談習近平出席G20峰會：彰顯以人類前途為懷、以人民福祉為念的世界級領袖擔當",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22afeae4b076e7d5731d4f.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "疑有人非法「兜售」客戶資料　港燈證實資料不真確",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221f26e4b076e7d5730fca.html",
-      "source": "點新聞-港聞",
+      "title": "習近平赴美出席G20峰會　一連4日行程一文睇",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22ab0ee4b076e7d5731cc3.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "宏福苑調查｜承建商宏業遭呈請清盤　被揭拖欠數百萬元薪金　押明年1月再訊",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221e23e4b076e7d5730f6d.html",
-      "source": "點新聞-港聞",
+      "title": "習近平圓滿結束出席G20峰會　離開邁阿密返回北京",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22a92de4b076e7d5731c9b.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "移民講人系列｜回流港人掀「二次文化衝擊」熱議　返港遇跑手即揞電話　落車講多謝惹側目",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221b5be4b076e7d5730efe.html",
-      "source": "點新聞-港聞",
+      "title": "外交部副部長華春瑩再度出任新聞發言人",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b229eebe4b076e7d5731ba3.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "半山太子樓美籍漢失兩勞力士手錶總值14萬　警列盜竊追查",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b2216cde4b076e7d5730e73.html",
-      "source": "點新聞-港聞",
+      "title": "專家解讀：中國在G20邁阿密峰會展現大國擔當",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b2299a9e4b076e7d5731b51.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "大埔太和路/翠樂街對角行人過路處啟用　明年內拓至15路口",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221226e4b076e7d5730e46.html",
-      "source": "點新聞-港聞",
+      "title": "渣打2027年展望：料聯儲局明年第四季減息　恒指目標24600點",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22708ee4b076e7d57318de.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "蔡天鳳案｜鄺港智繼鄺球後　亦就定罪判刑提上訴",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b220bb7e4b076e7d5730de6.html",
-      "source": "點新聞-港聞",
+      "title": "（有片）第28屆哈爾濱冰雪大世界今開園　遊客cos愛莎打卡　直呼「特別有緣份」",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b225d29e4b076e7d57316aa.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:04"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "歷史博物館今起辦「僑批」展　80件原件首度在港展出",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b220b35e4b076e7d5730ddf.html",
-      "source": "點新聞-港聞",
+      "title": "外交部：中美應共同落實兩國元首重要共識　維護經貿關係穩定發展態勢",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b224c28e4b076e7d57314d0.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "超強厄爾尼諾近巔峰　2027年糧價恐現波動　附3大慳錢法",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b220acfe4b076e7d5730dca.html",
-      "source": "點新聞-港聞",
+      "title": "日媒追問中方領導人與高市早苗交談內容　外交部：中方立場明確",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b2246c1e4b076e7d5731419.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "（有片）緊急警示系統測試明年1·6荔枝莊展開　以家訪通知受影響市民",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b220a93e4b076e7d5730dc7.html",
-      "source": "點新聞-港聞",
+      "title": "美方對台政策有無變化？外交部回應中美元首會晤涉台表態",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b224637e4b076e7d5731416.html",
+      "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
-    },
-    {
-      "title": "第二個港澳青少年愛國主義教育基地延安設立　陳國基勉青少年實地研學根植愛國情懷",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b220830e4b076e7d5730d7c.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
-    },
-    {
-      "title": "港鐵尖沙咀站往荃灣列車疑因制動問題冒煙　乘客疏散無人受傷",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21ffa8e4b076e7d5730cf0.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
-    },
-    {
-      "title": "新春搵外快！嗇色園黃大仙祠請臨時庶務員　日薪最高$1,100包午膳",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21ff5de4b076e7d5730cee.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
-    },
-    {
-      "title": "點直播｜緊急警示系統測試記者會｜12月16日",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21ff2ce4b076e7d5730ce6.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
-    },
-    {
-      "title": "eClass遭惡意攻擊　有校長籲學校建立後備溝通渠道　減少收集個人資料",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21fcc8e4b076e7d5730ccc.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:05"
-    },
-    {
-      "title": "香港作曲家及作詞家協會遭黑客勒索　私隱公署指涉逾4900人會員資料",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21f2d4e4b076e7d5730bf6.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "（有片）港鐵中年漢連番伸手非禮　女乘客斥「摸乜X嘢呀」",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21effee4b076e7d5730ba8.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "（有片）銅鑼灣商場哺乳室疑遭中學生霸佔　換片家長驚聞煙味嬲極投訴",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21e891e4b076e7d5730aea.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "《復聯5》今香港內地同步上映　羅拔唐尼全新身份回歸",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21e4e1e4b076e7d5730a9e.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "省港盃｜港隊明年1月大球場迎戰廣東隊　門票今開售最平40元（附連結）",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21e219e4b076e7d5730a70.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "發現灣區｜深圳灣海濱鞦韆爆紅　一鏡盡攬福田天際線",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21dae7e4b076e7d57309f7.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "1日限定！美心集團今全線7折　美心MX/美心西餅/Shake Shack",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d77ae4b076e7d573097e.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "（有片）網購包裹阻街　食環署月底全港執法",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d35ae4b076e7d5730933.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:06"
-    },
-    {
-      "title": "驗樓結合AI大數據　維修局明年鋪安全網",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d34ee4b076e7d5730931.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:07"
-    },
-    {
-      "title": "再獲殊榮！香港機場榮膺「全球最佳」　鞏固航空樞紐地位",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d0b2e4b076e7d57308e6.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:07"
-    },
-    {
-      "title": "五中全會精神宣講會｜代表委員：全會精神對港破解發展難題具重要啟示",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d09de4b076e7d57308e2.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:07"
-    },
-    {
-      "title": "《大公報》民調：逾八成受訪市民肯定政府施政表現",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21caa3e4b076e7d57307ce.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:07"
-    },
-    {
-      "title": "天文台：今日大致多雲有一兩陣雨　市區氣溫晚上降至約17度　新界再低幾度",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b215b58e4b076e7d5730560.html",
-      "source": "點新聞-港聞",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:07"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
       "title": "台食客排隊食東京知名壽司　遭店員以日文嘲笑衣着　網民：日本服務業真的越來越差",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b22172fe4b076e7d5730e76.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
       "title": "特朗普：美國願向中國出口更多芯片",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b221343e4b076e7d5730e4b.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
-      "title": "習近平出席特朗普舉行的晚宴　特朗普：不支持台灣地區領導人的想法和舉動",
+      "title": "（有片）習近平出席特朗普舉行的晚宴　特朗普：不支持台灣地區領導人的想法和舉動",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b22106de4b076e7d5730e3e.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
       "title": "打虎！吉林省委常委邱江被查",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b2200ade4b076e7d5730d07.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
       "title": "台陸委會稱無「台獨」問題　國台辦：偷換概念、混淆是非、自欺欺人",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21ff29e4b076e7d5730ce5.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
       "title": "「通」字當選為2026年海峽兩岸年度漢字　國台辦回應",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21fe85e4b076e7d5730ce1.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:56"
     },
     {
       "title": "國台辦回應賴清德相關言論：「台獨」分裂勢力膽敢鋌而走險　必將予以迎頭痛擊",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21faece4b076e7d5730c7d.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "江西撫州交通事故致6死　警方通報：排除酒駕毒駕嫌疑",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21f922e4b076e7d5730c44.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "廈門翔安機場即將投入運營　國台辦：支持金門共用翔安機場",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21f719e4b076e7d5730c18.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "台灣各界高度關注中央經濟工作會議　國台辦回應",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21f690e4b076e7d5730c15.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "（有片）近2萬平方米搭《冰雪奇緣》場景　科技加持砌冰效率倍增　哈爾濱冰雪大世界亮點大揭秘！",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21ec13e4b076e7d5730b47.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "習近平同美國總統特朗普舉行會晤",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21c8e9e4b076e7d57307ca.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "滬台論壇今登場　為兩岸關係注入「暖流」　將簽兩項備忘錄",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d8ade4b076e7d57309be.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
       "title": "五中全會精神宣講會｜代表委員：全會精神對港破解發展難題具重要啟示",
       "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d09de4b076e7d57308e2.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
+      "scraped_at": "2026-12-17 01:59:57"
     },
     {
-      "title": "習近平出席邁阿密G20峰會第二階段會議",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b2156d7e4b076e7d5730554.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
-    },
-    {
-      "title": "澳門舉行五中全會精神宣講會　岑浩輝：團結社會各界學習全會精神",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b2151e6e4b076e7d573051c.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:08"
-    },
-    {
-      "title": "專家談G20峰會：中國方案為世界注入動能和信心",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b214ae3e4b076e7d573045f.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "（有片）台灣高雄鐵騎士遭男子街頭斧頭鐮刀狂劈　兇犯逃亡14公里被捕",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b213ec5e4b076e7d5730335.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "習近平出席G20峰會並發表重要講話　外交部介紹有關情況",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20f4fae4b076e7d572f98c.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "英揆稱已邀李強明年1月訪英　或面見英王　外交部回應",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20ef62e4b076e7d572f920.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "特朗普稱中美同意延長關稅暫停措施　外交部：會適時發布消息",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20ed4fe4b076e7d572f8f9.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "國防部：強大的祖國和人民軍隊才是台灣最堅實的靠山",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20eaf3e4b076e7d572f8d1.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "國防部：日本右翼勢力不擇手段狂熱推進「新型軍國主義」",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20ea01e4b076e7d572f898.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "（有片）旅韓雙胞胎大熊貓「睿寶」「輝寶」啟程回國",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20e500e4b076e7d572f7db.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:09"
-    },
-    {
-      "title": "台女超市遭日男無故以購物籃砸臉　得逞後更企圖撞擊他人　網民驚呼：好恐怖",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20dcdfe4b076e7d572f719.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "點聞1分鐘｜梁傑財案三未成年疑犯受審　13歲被告恐僅囚18個月",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20c800e4b076e7d572f4ec.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "中央財辦解讀中央經濟工作會議　預計今年GDP增長4.6%",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20bf72e4b076e7d572f45d.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "日籍男試身室偷拍18歲女　勇父狂追將22歲嫌犯壓在地制服",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20b834e4b076e7d572f38b.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "國家統計局談明年經濟：有風有雨是常態　引擎行穩致遠靠的是底盤和動力引擎",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20b525e4b076e7d572f369.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "G20峰會丨習近平乘車抵達海湖莊園",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20aa3be4b076e7d572f200.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "國家統計局：11月國民經濟運行總體平穩　動能向新結構向優態勢明顯",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20a335e4b076e7d572f13e.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "點直播｜國新辦發布會　介紹2026年11月份國民經濟運行情況｜12月15日",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b209f14e4b076e7d572f108.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:10"
-    },
-    {
-      "title": "習近平出席二十國集團領導人峰會歡迎晚宴",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b208ab8e4b076e7d572ee87.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:11"
-    },
-    {
-      "title": "（有片）舊報檔案揭日寇揚州屠城暴行　機槍掃射百姓無一家幸免",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b2081b2e4b076e7d572ede4.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:11"
-    },
-    {
-      "title": "習近平會見法國總統馬克龍",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20720ce4b076e7d572ec84.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:11"
-    },
-    {
-      "title": "習近平出席二十國集團領導人第二十一次峰會並發表重要講話（全文）",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b202128e4b076e7d572eb05.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:11"
-    },
-    {
-      "title": "習近平：二十國集團成員應為世界經濟謀增長　為全球治理謀動力　為各國人民謀福祉",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b201ac5e4b076e7d572eaef.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:11"
-    },
-    {
-      "title": "習近平同二十國集團領導人集體合影",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20174ce4b076e7d572eae9.html",
-      "source": "點新聞-兩岸",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:11"
-    },
-    {
-      "title": "特朗普記者會上突然說「我要走了」：不能讓習主席等我",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b222e87e4b076e7d5731202.html",
+      "title": "（有片）《歡迎來龍餐館》上榜奧斯卡最佳國際影片短名單　唯一入圍華語片",
+      "link": "https://www.dotdotnews.com/a/202612/17/AP6b22a7f1e4b076e7d5731c95.html",
       "source": "點新聞-國際",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
+      "scraped_at": "2026-12-17 01:59:59"
     },
     {
-      "title": "不止黃樂及女下屬！黃仁勳據報在閉門聽證會承認曾與更多女子有染",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b222ae4e4b076e7d5731179.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "澤連斯基稱願以卸任換停戰？特朗普：就讓他下台吧",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b2228f2e4b076e7d573116e.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "移民講人系列｜回流港人掀「二次文化衝擊」熱議　返港遇跑手即揞電話　落車講多謝惹側目",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221b5be4b076e7d5730efe.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "每日助1人實現聖誕願望　華裔女富豪自掏腰包幫手圓夢",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221842e4b076e7d5730ea2.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "台食客排隊食東京知名壽司　遭店員以日文嘲笑衣着　網民：日本服務業真的越來越差",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22172fe4b076e7d5730e76.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "特朗普：美國願向中國出口更多芯片",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b221343e4b076e7d5730e4b.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "習近平出席特朗普舉行的晚宴　特朗普：不支持台灣地區領導人的想法和舉動",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22106de4b076e7d5730e3e.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:12"
-    },
-    {
-      "title": "超強厄爾尼諾近巔峰　2027年糧價恐現波動　附3大慳錢法",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b220acfe4b076e7d5730dca.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "遭黑熊追撲！印度女孩從單車摔下　店主迅速拉閘救一命",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22069be4b076e7d5730d78.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "《高達》著名漫畫家近藤和久離世　終年67歲",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22004ee4b076e7d5730d05.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "AI偽造醫療收據　騙取67天病假　日公務員遭解僱兼退還薪資",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21fb4fe4b076e7d5730c94.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "日本高絲網上服務遭黑客入侵　約3000顧客臉部照片外洩",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21f806e4b076e7d5730c30.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "梁傑財案｜希拉里首發聲　籲消除針對亞裔仇恨",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21e271e4b076e7d5730a77.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "習近平同美國總統特朗普舉行會晤",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21c8e9e4b076e7d57307ca.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "梁傑財案｜少年犯「屢抓屢放」　紐約司法失靈縱暴",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21dc76e4b076e7d5730a00.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:13"
-    },
-    {
-      "title": "伊朗領導人靠導彈和意志捍衛政權　險過生存關",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21db88e4b076e7d57309fe.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "專訪組織梁傑財悼念活動休斯敦僑領　「事件刺痛華人 團結爭取免恐懼權」",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21d800e4b076e7d57309a9.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "人工智能成G20焦點議題　多國促加強監管",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21cafde4b076e7d57307f5.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "習近平會見巴西總統盧拉：推動構建更加公正合理的全球治理體系",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21afeae4b076e7d57306e1.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "習近平繼續出席二十國集團領導人第二十一次峰會",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21bc40e4b076e7d5730724.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "G20峰會｜習近平：讓創新造福全人類（全文）",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21bbdee4b076e7d5730721.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "G20峰會｜習近平：加強全球能源合作　共創清潔美麗世界（全文）",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21bbc4e4b076e7d573071e.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "英國接棒成G20新一任輪值主席國",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b21b3a5e4b076e7d5730708.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:14"
-    },
-    {
-      "title": "（有片）伊朗說霍爾木茲從開始就是戰爭狀態",
-      "link": "https://www.dotdotnews.com/a/202612/16/AP6b2156f5e4b076e7d5730558.html",
-      "source": "點新聞-國際",
-      "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:15"
-    },
-    {
-      "title": "港交所與金管局推「數碼港元」方案　收市後交易時段可存入預繳按金",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b2116e0e4b076e7d572fe56.html",
+      "title": "渣打2027年展望：料聯儲局明年第四季減息　恒指目標24600點",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b22708ee4b076e7d57318de.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:16"
+      "scraped_at": "2026-12-17 02:00:01"
     },
     {
-      "title": "全球貿易融資中心為何選址香港？國際商會：看重香港韌性與金融科技優勢",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b210b77e4b076e7d572fc8d.html",
+      "title": "恒指失守22000關　利好消息支撐個別股份逆市造好｜大市點睇",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b225223e4b076e7d5731554.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:16"
+      "scraped_at": "2026-12-17 02:00:01"
     },
     {
-      "title": "金管局與國際商會簽署協議　成立全球貿易融資中心",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b2104c8e4b076e7d572fb4d.html",
+      "title": "香港推新稅務優惠招商引資　合資格企業最低享5%稅率",
+      "link": "https://www.dotdotnews.com/a/202612/16/AP6b224072e4b076e7d5731395.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:16"
+      "scraped_at": "2026-12-17 02:00:01"
     },
     {
-      "title": "中央財辦解讀中央經濟工作會議　預計今年GDP增長4.6%",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20bf72e4b076e7d572f45d.html",
-      "source": "點新聞-財經",
+      "title": "泰柯茶園旺角首店開業逾3個月結業 Believe據報月租17萬元接手",
+      "link": "https://www.edigest.hk/news/tai-ke-tea-garden-mong-kok-closure-believe-shop-rent-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2056008/",
+      "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:16"
+      "scraped_at": "2026-12-17 02:00:02"
     },
     {
-      "title": "國家統計局談明年經濟：有風有雨是常態　引擎行穩致遠靠的是底盤和動力引擎",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20b525e4b076e7d572f369.html",
-      "source": "點新聞-財經",
+      "title": "新地載通旗下綠色智軌33億元中標啟德集體運輸項目 預計2031年通車",
+      "link": "https://www.edigest.hk/news/green-art-kai-tak-transit-project-award-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2056001/",
+      "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:16"
+      "scraped_at": "2026-12-17 02:00:02"
     },
     {
-      "title": "國家統計局：11月國民經濟運行總體平穩　動能向新結構向優態勢明顯",
-      "link": "https://www.dotdotnews.com/a/202612/15/AP6b20a335e4b076e7d572f13e.html",
-      "source": "點新聞-財經",
+      "title": "「兒歌醫生」李家仁等斥2,400萬購環翠園遺產貨 單位62年升值約192倍",
+      "link": "https://www.edigest.hk/news/lee-kar-yan-happy-valley-greenview-garden-estate-property-purchase-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2055992/",
+      "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:16"
+      "scraped_at": "2026-12-17 02:00:02"
+    },
+    {
+      "title": "Anthropic報告：內部AI智能體約4.3萬個 人數約為員工8倍",
+      "link": "https://www.edigest.hk/news/anthropic-ai-agents-outnumber-employees-internal-report-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2055994/",
+      "source": "經濟一週",
+      "category": "新聞",
+      "scraped_at": "2026-12-17 02:00:02"
+    },
+    {
+      "title": "【AI單憑手指軌跡破解手機密碼】全程不見螢幕 GPT-6.3 Astra 5次中4次於10次內猜中 網民憂ATM密碼危",
+      "link": "https://www.edigest.hk/news/ai-gpt-6-3-astra-cracks-phone-passcodes-via-finger-movements-with-80-percent-accuracy-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-2055974/",
+      "source": "經濟一週",
+      "category": "新聞",
+      "scraped_at": "2026-12-17 02:00:02"
+    },
+    {
+      "title": "香港國際機場奪2026年全球最佳機場 連續兩年獲選最佳顧客體驗機場",
+      "link": "https://www.edigest.hk/news/hong-kong-airport-world-travel-awards-best-airport-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2055968/",
+      "source": "經濟一週",
+      "category": "新聞",
+      "scraped_at": "2026-12-17 02:00:02"
     },
     {
       "title": "李家超長子李文龍離任恒生　傳轉投中銀人壽任執行總裁",
       "link": "https://www.edigest.hk/news/gilbert-lee-leaves-hang-seng-reported-bank-of-china-life-appointment-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2055937/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:17"
+      "scraped_at": "2026-12-17 02:00:02"
     },
     {
       "title": "協鑫集團及朱共山涉披露違規遭中證監立案 兩港股分別跌22.2%及14.3%",
       "link": "https://www.edigest.hk/news/gcl-group-zhu-gongshan-disclosure-investigation-hong-kong-stocks-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2055945/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:17"
+      "scraped_at": "2026-12-17 02:00:02"
     },
     {
       "title": "紐約時報又又又再爆：黃仁勳閉門聽證會承認新內幕 認曾與「更多外國公民」發生性關係  涉至少 1 名台灣女性",
       "link": "https://www.edigest.hk/news/nyt-nvidia-ceo-jensen-huang-admits-sexual-relationships-with-more-foreign-nationals-including-woman-in-taiwan-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-2055934/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-16 14:36:17"
+      "scraped_at": "2026-12-17 02:00:02"
     },
     {
       "title": "Artificial Analysis Intelligence Index",
       "link": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
       "source": "Artificial Analysis",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:18",
+      "scraped_at": "2026-12-17 02:00:03",
       "rankings": [
         {
           "name": "Claude Fable 5.2 (Max, Default Fallback)",
@@ -1935,7 +1560,7 @@
       "link": "https://artificialanalysis.ai/agents/coding-agents#coding-agents-index",
       "source": "Artificial Analysis",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:18",
+      "scraped_at": "2026-12-17 02:00:03",
       "rankings": [
         {
           "name": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
@@ -2198,410 +1823,312 @@
       "ranking_status": "ok"
     },
     {
-      "title": "Galaxy Buds4 傳加入睡眠偵測　聽歌入睡後自動暫停播放　唔使播足成晚",
-      "link": "https://ezone.hk/article/20124287/Galaxy-Buds4-%E5%82%B3%E5%8A%A0%E5%85%A5%E7%9D%A1%E7%9C%A0%E5%81%B5%E6%B8%AC-%E8%81%BD%E6%AD%8C%E5%85%A5%E7%9D%A1%E5%BE%8C%E8%87%AA%E5%8B%95%E6%9A%AB%E5%81%9C%E6%92%AD%E6%94%BE-%E5%94%94%E4%BD%BF%E6%92%AD%E8%B6%B3%E6%88%90%E6%99%9A",
+      "title": "LG 電視韌體被指針對 RTINGS 評測優化　真實 25fps 內容抖動未解",
+      "link": "https://ezone.hk/article/20124533/LG-%E9%9B%BB%E8%A6%96%E9%9F%8C%E9%AB%94%E8%A2%AB%E6%8C%87%E9%87%9D%E5%B0%8D-RTINGS-%E8%A9%95%E6%B8%AC%E5%84%AA%E5%8C%96-%E7%9C%9F%E5%AF%A6-25fps-%E5%85%A7%E5%AE%B9%E6%8A%96%E5%8B%95%E6%9C%AA%E8%A7%A3",
       "source": "E-zone",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:19"
+      "scraped_at": "2026-12-17 02:00:04"
     },
     {
-      "title": "付費功能變免費！Gemini可直接操作5款Apple原生App 一句話將資料變簡報、PDF",
-      "link": "https://ezone.hk/article/20124552/%E4%BB%98%E8%B2%BB%E5%8A%9F%E8%83%BD%E8%AE%8A%E5%85%8D%E8%B2%BB-Gemini%E5%8F%AF%E7%9B%B4%E6%8E%A5%E6%93%8D%E4%BD%9C5%E6%AC%BEApple%E5%8E%9F%E7%94%9FApp-%E4%B8%80%E5%8F%A5%E8%A9%B1%E5%B0%87%E8%B3%87%E6%96%99%E8%AE%8A%E7%B0%A1%E5%A0%B1-PDF",
+      "title": "浴室寶開抽氣天花仍發霉？沖涼後做漏1步牆身照生黑點【潮濕天速乾廁開1模式】",
+      "link": "https://ezone.hk/article/20084298/%E6%B5%B4%E5%AE%A4%E5%AF%B6%E9%96%8B%E6%8A%BD%E6%B0%A3%E5%A4%A9%E8%8A%B1%E4%BB%8D%E7%99%BC%E9%9C%89-%E6%B2%96%E6%B6%BC%E5%BE%8C%E5%81%9A%E6%BC%8F1%E6%AD%A5%E7%89%86%E8%BA%AB%E7%85%A7%E7%94%9F%E9%BB%91%E9%BB%9E-%E6%BD%AE%E6%BF%95%E5%A4%A9%E9%80%9F%E4%B9%BE%E5%BB%81%E9%96%8B1%E6%A8%A1%E5%BC%8F",
       "source": "E-zone",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:19"
+      "scraped_at": "2026-12-17 02:00:04"
     },
     {
-      "title": "AI連碎紙都救得返！網傳AI僅用20分鐘還原四份文件 連高保密碎紙機都不足夠",
-      "link": "https://ezone.hk/article/20124599/AI%E9%80%A3%E7%A2%8E%E7%B4%99%E9%83%BD%E6%95%91%E5%BE%97%E8%BF%94-%E7%B6%B2%E5%82%B3AI%E5%83%85%E7%94%A820%E5%88%86%E9%90%98%E9%82%84%E5%8E%9F%E5%9B%9B%E4%BB%BD%E6%96%87%E4%BB%B6-%E9%80%A3%E9%AB%98%E4%BF%9D%E5%AF%86%E7%A2%8E%E7%B4%99%E6%A9%9F%E9%83%BD%E4%B8%8D%E8%B6%B3%E5%A4%A0",
-      "source": "E-zone",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:19"
-    },
-    {
-      "title": "男性脫髮有救？城大聯手內地研發「生髮神器」3 大技術直攻毛囊　小鼠實驗 28 日毛髮覆蓋率近 100%",
-      "link": "https://ezone.hk/article/20124243/%E7%94%B7%E6%80%A7%E8%84%AB%E9%AB%AE%E6%9C%89%E6%95%91-%E5%9F%8E%E5%A4%A7%E8%81%AF%E6%89%8B%E5%85%A7%E5%9C%B0%E7%A0%94%E7%99%BC-%E7%94%9F%E9%AB%AE%E7%A5%9E%E5%99%A8-3-%E5%A4%A7%E6%8A%80%E8%A1%93%E7%9B%B4%E6%94%BB%E6%AF%9B%E5%9B%8A-%E5%B0%8F%E9%BC%A0%E5%AF%A6%E9%A9%97-28-%E6%97%A5%E6%AF%9B%E9%AB%AE%E8%A6%86%E8%93%8B%E7%8E%87%E8%BF%91-100",
-      "source": "E-zone",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:19"
-    },
-    {
-      "title": "追趕日出日落與黃金時刻　原價 US $0.99《Sunset Camera》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/sunset-camera-catch-the-light-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
+      "title": "趣味遊戲鞏固小一基礎　原價 US $0.99《First Grade Kid Learning Games》限時免費",
+      "link": "https://www.newmobilelife.com/2026/12/17/first-grade-kid-learning-games-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "證件保單到期提醒不漏接　原價 US $0.99《Expire》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/expire-expiration-tracker-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
+      "title": "大字體桌面時鐘一眼看清　原價 US $0.99《Simply Clock》限時免費",
+      "link": "https://www.newmobilelife.com/2026/12/17/simply-clock-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "離線規劃三條運動路線　原價 US $39.99《Three Routes》終生版限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/three-routes-route-planner-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
+      "title": "Google DeepMind 發布 Gemini Titanium　漏洞挖掘測試達 92.2%",
+      "link": "https://www.newmobilelife.com/2026/12/17/gemini-titanium-cyber-defense/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "專注訓練紀錄零訂閱負擔　原價 US $0.99《Liftlog》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/liftlog-no-subscription-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-2/",
+      "title": "自製獨特限時動態　原價 US $0.99《Cut for Stories》限時免費",
+      "link": "https://www.newmobilelife.com/2026/12/17/cut-for-stories-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-4/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "快速篩選清理相簿　原價 US $0.99《Delete or Keep》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/delete-or-keep-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
-      "source": "NewMobileLife",
+      "title": "英國擬廢 BBC 電視牌照費 改向全英每戶年收 150 英鎊",
+      "link": "https://unwire.hk/2026/12/16/uk-bbc-tv-licence-household-fee-2028/movie-2/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "iOS 27.4 Beta 1 新功能一覽　Safari、Apple Music、App Store 改進",
-      "link": "https://www.newmobilelife.com/2026/12/16/ios-27-4-beta-1-%e6%96%b0%e5%8a%9f%e8%83%bd%e4%b8%80%e8%a6%bd/",
-      "source": "NewMobileLife",
+      "title": "Rokid Glasses 2 香港發佈   支援 4K 夜拍 + Dolby Audio　csl 優惠價 $5,088 預售",
+      "link": "https://unwire.hk/2026/12/16/rokid-glasses-2-hong-kong-csl-preorder/ai/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "Google 發表 Gemini Decision 2　決策模型基準 79 分並列第一",
-      "link": "https://www.newmobilelife.com/2026/12/16/google-gemini-decision-2/",
-      "source": "NewMobileLife",
+      "title": "OpenAI Jalapeño 據報低延遲跑分 每兆瓦吞吐量最高達 Rubin 17 倍",
+      "link": "https://unwire.hk/2026/12/16/openai-jalapeno-agentx-benchmark-nvidia-rubin/ai/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "iOS 27.3 強化 Apple Notes　Siri AI 可控制筆記與資料夾",
-      "link": "https://www.newmobilelife.com/2026/12/16/ios-27-3-apple-notes-siri/",
-      "source": "NewMobileLife",
+      "title": "加拿大央行行長警告 AI 金融風險 呼籲民眾家中儲備現金",
+      "link": "https://unwire.hk/2026/12/16/bank-of-canada-ai-risk-emergency-cash/ai/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "離線辨識周邊地標方位　原價 US $0.99《Wayside》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/wayside-whats-around-me-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
-      "source": "NewMobileLife",
+      "title": "美國擬要求平台登記 AI 模型使用者 託管中國模型須知誰在用",
+      "link": "https://unwire.hk/2026/12/16/us-trace-act-ai-model-user-registration/tech-secure/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "把照片變成成長時間軸　原價 US $0.99《Baby Days》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/baby-days-daily-photo-diary-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
-      "source": "NewMobileLife",
+      "title": "ChatGPT Skydive 經 iPhone 鏡像輸出操控 iPhone",
+      "link": "https://unwire.hk/2026/12/16/chatgpt-skydive-mac-iphone-mirroring-app-control/ai/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "Apple Music 與 App Store 或引入對話式 AI 搜尋　Ask Music 可建立播放清單及尋找演唱會",
-      "link": "https://www.newmobilelife.com/2026/12/16/apple-ask-music-ai-search/",
-      "source": "NewMobileLife",
+      "title": "客戶資料被盜須48小時通報 違者最高罰800萬",
+      "link": "https://unwire.hk/2026/12/16/hong-kong-privacy-data-breach-48-hour-reporting/tech-secure/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "iOS 27.4 Beta 為 Safari 加入圖片搜尋　照片及檔案自動上載至所選搜尋引擎",
-      "link": "https://www.newmobilelife.com/2026/12/16/ios-27-4-safari-image-search/",
-      "source": "NewMobileLife",
+      "title": "上海男開解僱會議自購手機遭清空 法院判公司道歉賠償",
+      "link": "https://unwire.hk/2026/12/16/shanghai-employer-remote-phone-wipe-court-ruling/tech-secure/",
+      "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "讓孩子主動完成每日任務　原價 US $0.99《Reward Chart for Kids》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/reward-chart-for-kids-kido-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "Apple 發佈 watchOS 27.4 Beta 1　續測 Siri Recap 與 Live Rewind",
-      "link": "https://www.newmobilelife.com/2026/12/16/apple-watchos-tvos-visionos-beta-5/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "Lyria 4 發表　Google AI 音樂生成可改段落、換樂器及上載錄音",
-      "link": "https://www.newmobilelife.com/2026/12/16/google-lyria-4-ai-music/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "Apple 釋出 iOS 27.4 首個測試版　2027 年首個重要更新",
-      "link": "https://www.newmobilelife.com/2026/12/16/ios-27-4-beta-safari-password/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "iOS 27.3 更新 Siri 功能　支援 Apple Home Collection 配件",
-      "link": "https://www.newmobilelife.com/2026/12/16/ios-27-3-apple-home-updates/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "Muse 推出 Windows 版　Meta 個人 AI 代理進駐桌面",
-      "link": "https://www.newmobilelife.com/2026/12/16/muse-windows-rollout/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "斷食飲食運動一站管理　原價 US $0.99《Fasvilo》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/fasvilo-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "OpenAI 更新 Dotmail　ChatGPT Dot 可代發電郵",
-      "link": "https://www.newmobilelife.com/2026/12/16/openai-dotmail-dot-email/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "iPhone 20 Pro 傳採用鈦金屬相機平台　取代全玻璃後蓋設計",
-      "link": "https://www.newmobilelife.com/2026/12/16/iphone-20-pro-titanium-camera-plateau/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
-    },
-    {
-      "title": "訓練幼童觀察力找出外星人　原價 US $0.99《Peekaboo》限時免費",
-      "link": "https://www.newmobilelife.com/2026/12/16/peekaboo-toddler-hide-seek-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
-      "source": "NewMobileLife",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:20"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "香港國際機場獲全球最佳機場 蟬聯最佳顧客體驗",
       "link": "https://unwire.hk/2026/12/16/hong-kong-airport-world-travel-awards/life-tech/travel/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "食環署打擊包裹阻街擴至全港 業界促罰平台勿罰速遞員",
       "link": "https://unwire.hk/2026/12/16/hong-kong-parcel-obstruction-delivery-fines/hottopic/spotlight/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "政府 1 月 6 日測試緊急警示系統 荔枝莊手機響 10 秒",
       "link": "https://unwire.hk/2026/12/16/hong-kong-emergency-alert-test-lai-chi-chong/life-tech/smartcity/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "eClass 證實資料遭未經授權存取 涉約 50 校暫定周五復服",
       "link": "https://unwire.hk/2026/12/16/eclass-cyberattack-unauthorized-access-schools-service-restoration/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "eClass遇襲約50校受影響　提防假冒校方催繳學費",
       "link": "https://unwire.hk/2026/12/16/eclass-cloud-attack-hong-kong-schools/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "Trend Micro 證實伺服器遭入侵 合作夥伴登入密碼外洩",
       "link": "https://unwire.hk/2026/12/16/trend-micro-nemesiis-partner-portal-data-breach/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "《黑神話》製作人分享 AI 動畫    GPT-6.3 Astra 用 53 分鐘完成《差一點》",
       "link": "https://unwire.hk/2026/12/16/feng-ji-gpt-6-3-astra-blender-animation/ai/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "緊急警示系統升級可分區發放 1 月 6 日西貢荔枝莊測試",
       "link": "https://unwire.hk/2026/12/16/hong-kong-emergency-alert-sai-kung-test/life-tech/smartcity/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "HKT.AI 實測：AI 零基礎仍輕鬆上手　逾 60 款貼地 AI 助手 + 24 小時真人支援",
       "link": "https://unwire.hk/2026/12/16/hkt-ai-review-photo-restoration-recipe-workout/life-tech/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "iOS 漏洞 Hotd0g 尚未修補 惡意 App 可讀其他 App 檔案",
       "link": "https://unwire.hk/2026/12/16/ios-hotd0g-sandbox-escape-zero-day/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "Anker Soundcore Liberty Buds 2 開箱評測｜耳機仔細細戴得穩 + 聲底有驚喜人聲清晰兼有低音",
       "link": "https://unwire.hk/2026/12/16/anker-soundcorelibertybuds2-review/mobile-music/headphones/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "富士警告改機韌體或令相機開不了機 籲只用官方版本",
       "link": "https://unwire.hk/2026/12/16/fujifilm-camera-firmware/dc/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
+    },
+    {
+      "title": "【re:Invent 2026】AWS Continuum 推三項預覽功能 由開源套件到 AI Agent 全方位防護",
+      "link": "https://unwire.hk/2026/12/16/aws-reinvent-2026-aws-continuum-security-preview/genai-and-cloud/",
+      "source": "Unwire.hk",
+      "category": "科技",
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
       "title": "約 8 成中學生每日用屏幕娛樂至少 2 小時 小組倡按年齡限時",
       "link": "https://unwire.hk/2026/12/16/hong-kong-youth-screen-time/life-tech/love-your-child/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "香港交易所推數碼港元支付 收市後可交衍生產品按金",
-      "link": "https://unwire.hk/2026/12/15/hkex-digital-hkd-after-hours-derivatives-margin/life-tech/epayment/",
+      "title": "【re:Invent 2026】AWS Context 正式推出 建立企業業務「活地圖」提升 AI Agent 準確度",
+      "link": "https://unwire.hk/2026/12/16/aws-reinvent-2026-aws-context-ai-agent/genai-and-cloud/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:05"
     },
     {
-      "title": "CASH 舊會員網站疑涉資料保安事故 籲會員慎防可疑來電",
-      "link": "https://unwire.hk/2026/12/15/cash-former-member-site-data-security-incident/tech-secure/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "title": "【易斯達航空】迎接20周年！公布全新品牌標誌、機身塗裝及空中服務員制服！",
+      "link": "https://flyday.hk/eastar-jet",
+      "source": "FlyDayhk",
+      "category": "旅遊",
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
-      "title": "朗廷酒店集團訂房資料遭擅取 遇可疑 WhatsApp 勿點連結",
-      "link": "https://unwire.hk/2026/12/15/langham-shiji-reviewpro-booking-data-whatsapp-scam/tech-secure/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
-    },
-    {
-      "title": "VOYAH 嵐圖夢想家 9 右軚版香港上市 HK$109.9 萬起",
-      "link": "https://unwire.hk/2026/12/15/voyah-dreamer-9-hong-kong-launch/life-tech/auto/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
-    },
-    {
-      "title": "小紅書兜售港大都大期終考「原卷」 3 科索價 4,000 人民幣",
-      "link": "https://unwire.hk/2026/12/15/xiaohongshu-hku-hkmu-final-exam-papers/hottopic/spotlight/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
-    },
-    {
-      "title": "騙徒講得出 IKEA 訂單細節 陳兩儀自述 10 年積蓄被騙光",
-      "link": "https://unwire.hk/2026/12/15/chan22-ikea-unionpay-refund-scam/tech-secure/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-16 14:36:21"
+      "title": "香港機場貴賓室｜土耳其航空Lounge開幕！設餐飲酒吧區、私人淋浴間",
+      "link": "https://flyday.hk/turkish-airlines-lounge-hong-kong",
+      "source": "FlyDayhk",
+      "category": "旅遊",
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "【澳洲自由行】悉尼出發探索新南威爾士州景點！香港航空悉尼及墨爾本機票88折優惠！",
       "link": "https://flyday.hk/hong-kong-airlines-australia-promo-sydney-nsw",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:06"
+    },
+    {
+      "title": "【長榮航空台灣優惠】3間航空一齊減燃油！來回台北 高雄連稅1千5起，包23kg行李！",
+      "link": "https://flyday.hk/eva-air-kaohsiung-promotions",
+      "source": "FlyDayhk",
+      "category": "旅遊",
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "【HK Express DBS優惠】單程飛大阪、沖繩、首爾、曼谷、高雄等9折！滿$3,000獲$300 HK Express 代金券！",
       "link": "https://flyday.hk/hkexpress-dbs-promotions",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "【2026 燃油附加費最新消息】國泰 快運及港航等12月16日起減燃油費｜航空公司燃油附加費一覽（持續更新）",
       "link": "https://flyday.hk/fuel-surcharge",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "【香港航空日本優惠】福岡來回連稅1千7起！包23kg行李！限1月出發、官網快閃價！",
       "link": "https://flyday.hk/hong-kong-airlines-japan-promotions",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
-      "title": "【香港航空加拿大優惠】直航溫哥華來回連稅5千6起！包23kg行李！1至3月出發、橫跨農曆新年及復活節",
-      "link": "https://flyday.hk/hong-kong-airlines-canada-promotion",
-      "source": "FlyDayhk",
+      "title": "連稅千六飛釜山！包15kg寄艙行李！明年2月至3月出發！凌晨機去晚機返！香港飛釜山來回連稅只需$1,617起 – EastarJet 易斯達航空 (優惠至12月22日)",
+      "link": "https://www.meethk.com/166677/",
+      "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:21"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "國泰飛台灣！連稅千六！明年3月31日前出發！香港飛台北、高雄來回連稅只需$1,613起 – 國泰航空 (優惠至1月8日)",
       "link": "https://www.meethk.com/166669/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "抵呀！連稅千七飛福岡！只限今日！明年1月份出發！包23kg寄艙行李！香港飛福岡來回連稅只需$1,718起 – 香港航空 (優惠至12月15日11:59pm)",
       "link": "https://www.meethk.com/166649/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "抵呀！連稅2千5飛札幌！明年2月至3月出發！包20kg寄艙行李！香港飛札幌來回連稅只需$2,577起 – 大灣區航空 (優惠至12月24日)",
       "link": "https://www.meethk.com/166644/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "連稅二千飛大阪！明年1月至3月出發！包20kg寄艙行李！香港飛大阪來回連稅只需$2,096起 – 大灣區航空 (優惠至12月24日)",
       "link": "https://www.meethk.com/166602/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "【選乘新加坡航空飛澳洲7大熱門城市】飛澳洲來回連稅HK$6,280起！悉尼/墨爾本/珀斯/阿德萊德/布里斯班等！KrisFlyer會員送新幣$35(約HK$210)KrisShop禮券+全程無限量免費機上Wi-Fi！體驗樟宜機場無縫轉機！",
       "link": "https://www.meethk.com/166471/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "連稅2千8飛札幌！明年2月至4月出發！包20kg寄艙行李！香港飛札幌來回連稅只需$2,899起 – 大灣區航空 (優惠至12月24日)",
       "link": "https://www.meethk.com/166565/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     },
     {
       "title": "連稅千四飛沖繩！明年1月份出發！香港飛沖繩來回連稅只需$1,401起 – 大灣區航空 (優惠至12月24日)",
       "link": "https://www.meethk.com/166524/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
-    },
-    {
-      "title": "國泰飛上海！連稅千六起！明年1月29日前出發！香港飛上海來回連稅只需$1,615起 – 國泰航空",
-      "link": "https://www.meethk.com/166489/",
-      "source": "MeetHK",
-      "category": "旅遊",
-      "scraped_at": "2026-12-16 14:36:22"
+      "scraped_at": "2026-12-17 02:00:06"
     }
   ]
 }
