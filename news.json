@@ -1,13 +1,101 @@
 {
-  "update_time": "2026-12-22 03:03:27",
-  "total": 112,
+  "update_time": "2026-12-22 09:29:53",
+  "total": 138,
   "news": [
+    {
+      "title": "【西甲】畢爾包VS貝迪斯",
+      "link": "https://sports.now.com/home/video#tvVideoId=202612012185217&type=spain",
+      "published_at": "2026-12-22T07:34:20+08:00",
+      "scraped_at": "2026-12-22 09:29:16",
+      "observed_at": "2026-12-22T09:29:16.562299+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "維拉拆「車」 艾馬利：我的聖誕禮物",
+      "link": "https://sports.now.com/home/news/details?id=39893309095",
+      "published_at": "2026-12-22T07:33:41+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "沙比慨嘆食詐糊：很接近入波",
+      "link": "https://sports.now.com/home/news/details?id=39893309094",
+      "published_at": "2026-12-22T07:23:42+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "傳曼聯開水喉救亡 鎖定3位置",
+      "link": "https://sports.now.com/home/news/details?id=39892626983",
+      "published_at": "2026-12-22T07:21:51+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "馬天尼斯落實出任美國隊主帥",
+      "link": "https://sports.now.com/home/news/details?id=39892626981",
+      "published_at": "2026-12-22T06:52:19+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "【英超】車路士VS阿士東維拉",
+      "link": "https://sports.now.com/home/video#tvVideoId=202612012185218&type=england",
+      "published_at": "2026-12-22T06:50:28+08:00",
+      "scraped_at": "2026-12-22 09:29:16",
+      "observed_at": "2026-12-22T09:29:16.562299+08:00",
+      "content_type": "video",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "車仔主場吞10人維拉雙蛋",
+      "link": "https://sports.now.com/home/news/details?id=39885391778",
+      "published_at": "2026-12-22T06:50:28+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
+    {
+      "title": "爬行避蜂群 踢波變軍事訓練？",
+      "link": "https://sports.now.com/home/news/details?id=39892626980",
+      "published_at": "2026-12-22T06:46:21+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
+      "content_type": "news",
+      "published_at_precision": "exact",
+      "source": "Now Sports",
+      "category": "足球"
+    },
     {
       "title": "名記者爆加拿曹不獲派落場 因維拉不欲買斷",
       "link": "https://sports.now.com/home/news/details?id=39892626979",
       "published_at": "2026-12-21T22:59:31+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -17,8 +105,8 @@
       "title": "對手撼頭恐受傷 安德列治前鋒攬實防跌",
       "link": "https://sports.now.com/home/news/details?id=39892626978",
       "published_at": "2026-12-21T22:41:54+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -28,8 +116,8 @@
       "title": "馬圖斯建議拜仁簽哈伐斯：可頂簡尼穆斯亞拿",
       "link": "https://sports.now.com/home/news/details?id=39893309090",
       "published_at": "2026-12-21T22:36:55+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -39,8 +127,8 @@
       "title": "列查利臣投特拉布宗拍沙拿？",
       "link": "https://sports.now.com/home/news/details?id=39892626976",
       "published_at": "2026-12-21T22:33:13+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -50,8 +138,8 @@
       "title": "邊個大熱接替葉士域治帥印？",
       "link": "https://sports.now.com/home/news/details?id=39893309080",
       "published_at": "2026-12-21T17:36:40+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -61,8 +149,8 @@
       "title": "上田綺世日向上身 今季17場入11球",
       "link": "https://sports.now.com/home/news/details?id=39893309078",
       "published_at": "2026-12-21T15:33:50+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -72,8 +160,8 @@
       "title": "利雲超自律 皆因健身室有buddy",
       "link": "https://sports.now.com/home/news/details?id=39893309077",
       "published_at": "2026-12-21T14:49:54+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -83,8 +171,8 @@
       "title": "靚佬迪巴拿率隊友面對球迷：不能只接受掌聲",
       "link": "https://sports.now.com/home/news/details?id=39892626971",
       "published_at": "2026-12-21T14:47:02+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -94,8 +182,8 @@
       "title": "安巴比射爆西甲列強 向拉莫斯致敬",
       "link": "https://sports.now.com/home/news/details?id=39893309076",
       "published_at": "2026-12-21T14:41:54+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -105,8 +193,8 @@
       "title": "羅渣士馬天尼斯齊倒戈 麥堅：維拉潛力更高",
       "link": "https://sports.now.com/home/news/details?id=39893309073",
       "published_at": "2026-12-21T14:31:23+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -116,8 +204,8 @@
       "title": "泰維斯：顧家好爸爸是美斯最好一面",
       "link": "https://sports.now.com/home/news/details?id=39893309072",
       "published_at": "2026-12-21T14:21:29+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -127,8 +215,8 @@
       "title": "【場上對弈】當拿隆馬派膠曼城險勝 英超榜首暗湧未止",
       "link": "https://sports.now.com/home/news/details?id=39893309071",
       "published_at": "2026-12-21T12:06:47+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -138,8 +226,8 @@
       "title": "泰維斯告別賽大四喜 美斯戴帽贈慶",
       "link": "https://sports.now.com/home/news/details?id=39892626969",
       "published_at": "2026-12-21T10:37:08+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
@@ -149,920 +237,977 @@
       "title": "索利斯入「廠」處子入球：好開心冇越位",
       "link": "https://sports.now.com/home/news/details?id=39892626968",
       "published_at": "2026-12-21T10:26:44+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
+      "scraped_at": "2026-12-22 09:29:31",
+      "observed_at": "2026-12-22T09:29:31.677102+08:00",
       "content_type": "news",
       "published_at_precision": "exact",
       "source": "Now Sports",
       "category": "足球"
     },
     {
-      "title": "陳肇麒：維拉作客醒挑戰復勇藍戰士",
-      "link": "https://sports.now.com/home/news/details?id=39885391789",
-      "published_at": "2026-12-21T07:57:30+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "李家超發文祝冬至快樂　在京工作po餃子相",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29d183e4b076e7d573883b.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【西甲】艾拉維斯VS艾爾切",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612012185210&type=spain",
-      "published_at": "2026-12-21T07:37:02+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "友邦嘉年華今午5時正式開放　正進行最後階段測試",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c835e4b076e7d57386cf.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【西甲】基達菲VS利雲特",
-      "link": "https://sports.now.com/home/video#tvVideoId=202611172181753&type=spain",
-      "published_at": "2026-12-21T07:37:02+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "東盟經貿中心創始人捲騙案　商經局：丘應樺參加開幕屬應邀出席",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c445e4b076e7d57386b1.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【意甲】阿特蘭大VS拿玻里",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612012185212&type=otherSoccer",
-      "published_at": "2026-12-21T07:37:02+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "（有片）羅便臣道私家車高處墮下起火　男司機當場不治",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c438e4b076e7d57386ac.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【英超】諾定咸森林VS愛華頓",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612012185207&type=england",
-      "published_at": "2026-12-21T07:35:04+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "特首述職｜港區全國人大代表：政府拚經濟謀發展惠民生　實績獲認可",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c3f6e4b076e7d57386a8.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【西甲】華歷簡奴VS馬拉加",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612012185204&type=spain",
-      "published_at": "2026-12-21T07:35:04+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "特首述職｜立法會議員：加快北都建設　發展經濟改善民生",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29bf45e4b076e7d5738659.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【西甲】切爾達VS馬德里體育會",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612012185208&type=spain",
-      "published_at": "2026-12-21T07:35:04+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "港珠澳大橋珠海公路口岸今年進出境客車破600萬輛次",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29bc21e4b076e7d5738655.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "馬體會2蛋贈切爾達 12月聯賽首勝",
-      "link": "https://sports.now.com/home/news/details?id=39887303160",
-      "published_at": "2026-12-21T07:35:04+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "點擊香江｜習主席聽取李家超述職點亮香港高質量發展燈塔",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29b896e4b076e7d57385f3.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:37"
     },
     {
-      "title": "【英超‧預告】車仔鋒線缺人難發「維」",
-      "link": "https://sports.now.com/home/news/details?id=39893309069",
-      "published_at": "2026-12-21T07:23:47+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "特首述職｜司局長感謝習主席充分肯定特區政府工作　對未來發展指明方向",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29b55ce4b076e7d57385ba.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:38"
     },
     {
-      "title": "紅魔聖誕墊底 第5個「生還者」？",
-      "link": "https://sports.now.com/home/news/details?id=39893309068",
-      "published_at": "2026-12-21T06:48:14+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "【西甲】拉科魯尼亞VS皇家馬德里",
-      "link": "https://sports.now.com/home/video#tvVideoId=202612012185213&type=spain",
-      "published_at": "2026-12-21T06:45:51+08:00",
-      "scraped_at": "2026-12-22 03:02:52",
-      "observed_at": "2026-12-22T03:02:52.958600+08:00",
-      "content_type": "video",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "安巴比牛一起孖 皇馬輕取拉科魯尼亞",
-      "link": "https://sports.now.com/home/news/details?id=39892626967",
-      "published_at": "2026-12-21T06:45:51+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
-    },
-    {
-      "title": "曼聯輸波跌榜尾 普捷天奴：一定能護級",
-      "link": "https://sports.now.com/home/news/details?id=39893309067",
-      "published_at": "2026-12-21T06:43:14+08:00",
-      "scraped_at": "2026-12-22 03:03:04",
-      "observed_at": "2026-12-22T03:03:04.279960+08:00",
-      "content_type": "news",
-      "published_at_precision": "exact",
-      "source": "Now Sports",
-      "category": "足球"
+      "title": "發現灣區｜今日冬至「冬大過年」！港人微涼中嘆盆菜/食湯圓慶團圓",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b28db0ee4b076e7d5737b89.html",
+      "source": "點新聞-港聞",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:38"
     },
     {
       "title": "天文台：早上市區最低約13℃　新界普遍寒冷",
       "link": "https://www.dotdotnews.com/a/202612/22/AP6b2944a2e4b076e7d57383db.html",
       "source": "點新聞-港聞",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:09"
+      "scraped_at": "2026-12-22 09:29:38"
+    },
+    {
+      "title": "美國勒索加碼　台半導體業恐人財兩失",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c737e4b076e7d57386ca.html",
+      "source": "點新聞-兩岸",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:40"
+    },
+    {
+      "title": "特首述職｜港區全國人大代表：政府拚經濟謀發展惠民生　實績獲認可",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c3f6e4b076e7d57386a8.html",
+      "source": "點新聞-兩岸",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:40"
+    },
+    {
+      "title": "全國省級黨委換屆完成近半　「70後」常委首超「60後」　省委書記「60後」為主",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c3c6e4b076e7d57386a5.html",
+      "source": "點新聞-兩岸",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:40"
+    },
+    {
+      "title": "特首述職｜立法會議員：加快北都建設　發展經濟改善民生",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29bf45e4b076e7d5738659.html",
+      "source": "點新聞-兩岸",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:40"
+    },
+    {
+      "title": "港珠澳大橋珠海公路口岸今年進出境客車破600萬輛次",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29bc21e4b076e7d5738655.html",
+      "source": "點新聞-兩岸",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:40"
     },
     {
       "title": "特首述職｜李家超：匯報香港整體情況　包括政府工作六個重點",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b292822e4b076e7d57381ca.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:40"
     },
     {
       "title": "專家：遼寧艦兩個多月海上部署創紀錄　航母編隊體系作戰能力顯著增強",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b292582e4b076e7d57381c8.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:40"
     },
     {
       "title": "台灣東南部海域4.3級地震　屬極淺層地震",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b291724e4b076e7d57380c4.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:40"
     },
     {
       "title": "易煉紅嚴重違紀違法被「雙開」　曾任浙江江西書記",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b290fd8e4b076e7d573803f.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "習近平聽取岑浩輝述職報告：要深入推進橫琴粵澳深度合作區建設",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b290592e4b076e7d5737f6f.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "甘肅會寧地震次生地質災害排查完成",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28fa5ee4b076e7d5737e3d.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "河北省政協原副主席姜德果一審被判無期徒刑",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28f9a5e4b076e7d5737e29.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "習近平聽取李家超述職報告：特區政府要落實好五年發展規劃",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28f994e4b076e7d5737e25.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:11"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "全國人大常委會會議下周舉行　審議人工智能法草案等",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28f129e4b076e7d5737d72.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "官宣！Lisa明年2月登澳門銀河　售票安排待公布",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28eefee4b076e7d5737d36.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "海軍遼寧艦編隊完成遠海實戰化訓練",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28dfeae4b076e7d5737bbe.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:41"
     },
     {
       "title": "美方將中國企業列入涉伊制裁名單　外交部：堅決反對",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28dbe0e4b076e7d5737b94.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "國新辦周三舉行中外記者見面會　港產太空人黎家盈將亮相",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28dbf1e4b076e7d5737b97.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "日本大幅提升防衛費　外交部：國際社會應高度警惕",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28db5ce4b076e7d5737b90.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "美國再出招限制中國獲取先進芯片　外交部：堅決維護中國企業正當權益",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28d84be4b076e7d5737b5a.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "點聞1分鐘｜警放蛇打擊跨境「白牌車」　拘50歲男司機　扣兩地牌七人車",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28cd4be4b076e7d5737a1f.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:12"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "西安警方通報：涉中金公司相關信息不實",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28a4fde4b076e7d57376f6.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:13"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "人民日報：一個負責任大國自信站在世界舞台中央",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b289e7fe4b076e7d57376af.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:13"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "87版《紅樓夢》晴雯飾演者安雯去世　享年58歲",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b287f7de4b076e7d5737456.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:13"
+      "scraped_at": "2026-12-22 09:29:42"
     },
     {
       "title": "財經早知道｜聖誕前夕焦點不斷！Anthropic入納指100　年底息口走向備受矚目",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b2524cde4b076e7d57345f9.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:13"
+      "scraped_at": "2026-12-22 09:29:43"
     },
     {
       "title": "河套香港園區開園一周年　創科熱土赫然成形",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b286560e4b076e7d57372b5.html",
       "source": "點新聞-兩岸",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:13"
+      "scraped_at": "2026-12-22 09:29:43"
+    },
+    {
+      "title": "黃仁勳年終信再致歉：將成為更好的領導者　我會全力以赴",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c831e4b076e7d57386cd.html",
+      "source": "點新聞-國際",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:44"
+    },
+    {
+      "title": "美國勒索加碼　台半導體業恐人財兩失",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c737e4b076e7d57386ca.html",
+      "source": "點新聞-國際",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:44"
+    },
+    {
+      "title": "墨西哥總統：反對任何針對古巴的軍事干預",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c4e6e4b076e7d57386c7.html",
+      "source": "點新聞-國際",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:44"
+    },
+    {
+      "title": "（有片）伊朗稱打擊科威特一美國空軍基地",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29c43de4b076e7d57386ae.html",
+      "source": "點新聞-國際",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:44"
+    },
+    {
+      "title": "安理會向聯大推薦聯合國副秘書長波拉德為代理秘書長",
+      "link": "https://www.dotdotnews.com/a/202612/22/AP6b29b993e4b076e7d573860a.html",
+      "source": "點新聞-國際",
+      "category": "新聞",
+      "scraped_at": "2026-12-22 09:29:44"
     },
     {
       "title": "（有片）塞爾維亞前總理武切維奇被捕　武契奇回應",
       "link": "https://www.dotdotnews.com/a/202612/22/AP6b2943bfe4b076e7d57383d8.html",
       "source": "點新聞-國際",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:15"
+      "scraped_at": "2026-12-22 09:29:44"
     },
     {
       "title": "鴻昇證券遭網絡入侵暫停交易　環球戰略疑涉可疑買盤今停牌",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28e82ae4b076e7d5737c6f.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "鴻昇證券遭入侵｜方保僑：事件性質已超越資料外洩　危及金融市場信任",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28e697e4b076e7d5737c67.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "強積金「全自由行」開跑！轉會有三大陷阱　專家警告勿忽視風險",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28deebe4b076e7d5737bb7.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "鴻昇證券遭入侵｜13券商沽3582萬元環球戰略股份　逾2800萬可疑款項遭凍結",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28dcc6e4b076e7d5737ba0.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "金管局成立量子金融專家小組　應對量子技術風險",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28d38be4b076e7d5737ac5.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "新世界發展上海K11 ELYSEA寫字樓出租率約80%　高端零售及商務佔77%",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28d06ee4b076e7d5737a8c.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "懶人包｜強積金首階段「全自由行」今日實施　攻略及注意事項一文睇",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b28a74ee4b076e7d5737716.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "強積金「全自由行」首階段今起實施　僱主供款亦可轉移　打工仔首次全面掌控退休金",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b2892dee4b076e7d57375d0.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:17"
+      "scraped_at": "2026-12-22 09:29:46"
     },
     {
       "title": "財經早知道｜聖誕前夕焦點不斷！Anthropic入納指100　年底息口走向備受矚目",
       "link": "https://www.dotdotnews.com/a/202612/21/AP6b2524cde4b076e7d57345f9.html",
       "source": "點新聞-財經",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:19"
+      "scraped_at": "2026-12-22 09:29:48"
     },
     {
       "title": "foodpanda 香港企業餐飲津貼訂單按年增逾三成　最活躍企業下單逾23萬張商戶總數增16%",
       "link": "https://www.edigest.hk/news/foodpanda-hong-kong-corporate-meal-allowance-orders-merchant-growth-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2056942/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "長實32.08億元奪石門住宅地 每呎樓面地價約5,997元",
       "link": "https://www.edigest.hk/news/ck-asset-sha-tin-shek-mun-residential-site-land-tender-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2056944/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "金管局兩大專家小組出招  32 人眾「量子金融專家小組」正式成立 宣布開源後量子密碼學（PQC）工具包 免費予科企、保險、券商及非金融業使用  直言「以AI 對抗 AI」",
       "link": "https://www.edigest.hk/news/hkma-launches-32-member-quantum-finance-expert-group-open-sources-pqc-toolkit-and-pushes-ai-vs-ai-cyber-defense-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-2056940/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "北角49年嘉蘭大廈一房460萬沽 持貨7個月帳面賺114萬",
       "link": "https://www.edigest.hk/news/north-point-garland-mansion-flat-resale-profit-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2056930/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "1個月港元拆息升穿4厘 創近20個月高單計息率高於新造H按封頂息率",
       "link": "https://www.edigest.hk/news/hong-kong-one-month-hibor-above-four-percent-mortgage-cap-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-ed07-2056837/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "黑客入侵 港券商急凍交易資金 T+2交收前成功攔截  環球戰略成交暴增逾 2,000 倍後今早停牌",
       "link": "https://www.edigest.hk/news/hk-brokerages-hacked-authorities-freeze-funds-before-t2-settlement-global-strategic-8007-halted-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-2056802/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "【金管局最快今日內設後量子專家小組】下令全港銀行急查網絡安全！聯手四院校及兩電訊商抵禦量子破解風險",
       "link": "https://www.edigest.hk/news/hkma-to-launch-post-quantum-expert-group-orders-banks-to-review-cybersecurity-for-pqc-transition-%e5%8d%b3%e6%99%82%e8%b2%a1%e7%b6%93-2056792/",
       "source": "經濟一週",
       "category": "新聞",
-      "scraped_at": "2026-12-22 03:03:21"
+      "scraped_at": "2026-12-22 09:29:49"
     },
     {
       "title": "Artificial Analysis Intelligence Index",
       "link": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
       "source": "Artificial Analysis",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:22",
+      "scraped_at": "2026-12-22 09:29:49",
       "rankings": [
+        {
+          "name": "Claude Opus 5.6 (Max, Default Fallback)",
+          "score": 64.8220829086377,
+          "rank": 1
+        },
+        {
+          "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+          "score": 61.9853089762242,
+          "rank": 2
+        },
         {
           "name": "Claude Fable 5.2 (Max, Default Fallback)",
           "score": 61.6210085199667,
-          "rank": 1
+          "rank": 3
         },
         {
           "name": "GPT-6.3 Astra (Max)",
           "score": 61.4582919833131,
-          "rank": 2
+          "rank": 4
+        },
+        {
+          "name": "Claude Opus 5.6 (High, Default Fallback)",
+          "score": 61.2017898455013,
+          "rank": 5
+        },
+        {
+          "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+          "score": 59.1400012794192,
+          "rank": 6
         },
         {
           "name": "Gemini 4 Neon (Xhigh)",
           "score": 59.1047350754494,
-          "rank": 3
+          "rank": 7
         },
         {
           "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
           "score": 58.9850085111108,
-          "rank": 4
+          "rank": 8
         },
         {
           "name": "GPT-6.3 Astra (Xhigh)",
           "score": 58.9294033955331,
-          "rank": 5
+          "rank": 9
+        },
+        {
+          "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+          "score": 58.9123694324357,
+          "rank": 10
+        },
+        {
+          "name": "Claude Opus 5.6 (Low, Default Fallback)",
+          "score": 58.7071304407288,
+          "rank": 11
         },
         {
           "name": "Claude Fable 5.2 (High, Default Fallback)",
           "score": 58.0533971742478,
-          "rank": 6
+          "rank": 12
         },
         {
           "name": "GPT-6.3 Astra (High)",
           "score": 57.6399601431962,
-          "rank": 7
+          "rank": 13
+        },
+        {
+          "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+          "score": 57.3980468690018,
+          "rank": 14
         },
         {
           "name": "Gemini 4 Neon (High)",
           "score": 56.8318463351923,
-          "rank": 8
+          "rank": 15
         },
         {
           "name": "Claude Opus 5.5 (Max, Default Fallback)",
           "score": 55.1326026904028,
-          "rank": 9
+          "rank": 16
         },
         {
           "name": "Gemini 4 Carbon (High)",
           "score": 55.1224907887534,
-          "rank": 10
+          "rank": 17
         },
         {
           "name": "Gemini Helium (Xhigh)",
           "score": 54.7610961734445,
-          "rank": 11
+          "rank": 18
+        },
+        {
+          "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+          "score": 54.2498241094267,
+          "rank": 19
         },
         {
           "name": "GPT-6.2 Sol (Max)",
           "score": 53.8089402758824,
-          "rank": 12
+          "rank": 20
         },
         {
           "name": "GPT-6.3 Astra (Medium)",
           "score": 53.6787721354343,
-          "rank": 13
+          "rank": 21
         },
         {
           "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
           "score": 53.5729037882185,
-          "rank": 14
+          "rank": 22
         },
         {
           "name": "Claude Fable 5.2 (Medium, Default Fallback)",
           "score": 53.5376399869308,
-          "rank": 15
+          "rank": 23
         },
         {
           "name": "Gemini 4 Carbon (Medium)",
           "score": 53.3946535244072,
-          "rank": 16
+          "rank": 24
         },
         {
           "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
           "score": 51.9579804656421,
-          "rank": 17
+          "rank": 25
         },
         {
           "name": "GPT-6.2 Sol (Xhigh)",
           "score": 51.7941421673906,
-          "rank": 18
+          "rank": 26
         },
         {
           "name": "GPT-6.2 Sol (High)",
           "score": 51.0594778465979,
-          "rank": 19
+          "rank": 27
         },
         {
           "name": "Claude Fable 5.2 (Low, Default Fallback)",
           "score": 50.6421645700685,
-          "rank": 20
+          "rank": 28
         },
         {
           "name": "Gemini 4 Neon (Medium)",
           "score": 50.5078511325897,
-          "rank": 21
+          "rank": 29
         },
         {
           "name": "Gemini 4 Carbon (Low)",
           "score": 50.217171956498,
-          "rank": 22
+          "rank": 30
         },
         {
           "name": "Gemini 4 Hydrogen (Xhigh)",
           "score": 49.9286098794641,
-          "rank": 23
+          "rank": 31
         },
         {
           "name": "Gemini Helium (High)",
           "score": 49.8110294411515,
-          "rank": 24
+          "rank": 32
+        },
+        {
+          "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+          "score": 49.0657375386896,
+          "rank": 33
         },
         {
           "name": "GPT-6.2 Sol (Medium)",
           "score": 47.8942122420326,
-          "rank": 25
+          "rank": 34
         },
         {
           "name": "Claude Opus 5.5 (High, Default Fallback)",
           "score": 47.6419973115874,
-          "rank": 26
+          "rank": 35
         },
         {
           "name": "GPT-6.1 Terra (Max)",
           "score": 46.9858536044553,
-          "rank": 27
+          "rank": 36
         },
         {
           "name": "Gemini 4 Hydrogen (High)",
           "score": 46.772830123134,
-          "rank": 28
+          "rank": 37
         },
         {
           "name": "Muse Wonder Full (Max)",
           "score": 46.4893123212574,
-          "rank": 29
+          "rank": 38
         },
         {
           "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
           "score": 46.3952173084171,
-          "rank": 30
+          "rank": 39
+        },
+        {
+          "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+          "score": 45.9235210984581,
+          "rank": 40
         },
         {
           "name": "Claude Opus 5.5 (Medium, Default Fallback)",
           "score": 44.7075793419515,
-          "rank": 31
+          "rank": 41
         },
         {
           "name": "Kimi K3.1 Pro",
           "score": 43.0565261944611,
-          "rank": 32
+          "rank": 42
         },
         {
           "name": "MiniMax-M4 (Max)",
           "score": 42.7126721186827,
-          "rank": 33
+          "rank": 43
         },
         {
           "name": "GPT-6.1 Terra (Xhigh)",
           "score": 41.0686596540158,
-          "rank": 34
+          "rank": 44
         },
         {
           "name": "Gemini Helium (Medium)",
           "score": 39.9245351842949,
-          "rank": 35
+          "rank": 45
         },
         {
           "name": "Muse Wonder (Max)",
           "score": 39.8816962357532,
-          "rank": 36
+          "rank": 46
         },
         {
           "name": "Qwen4 Max",
           "score": 39.2375112348723,
-          "rank": 37
+          "rank": 47
         },
         {
           "name": "Gemini 4 Neon (Low)",
           "score": 38.7964784032115,
-          "rank": 38
+          "rank": 48
         },
         {
           "name": "GPT-6.3 Astra (Low)",
           "score": 38.6282534911332,
-          "rank": 39
+          "rank": 49
         },
         {
           "name": "GPT-6.1 Terra (High)",
           "score": 37.9312786790921,
-          "rank": 40
+          "rank": 50
         },
         {
           "name": "DeepSeek V4.1 Flash 1214 (Max)",
           "score": 37.669652716048,
-          "rank": 41
+          "rank": 51
         },
         {
           "name": "Claude Sonnet 5.5 (High, Default Fallback)",
           "score": 37.6668881691849,
-          "rank": 42
+          "rank": 52
         },
         {
           "name": "SubQ Savant 1.5",
           "score": 37.4212601659118,
-          "rank": 43
+          "rank": 53
         },
         {
           "name": "GLM-5.4 (Max)",
           "score": 37.1729820912623,
-          "rank": 44
+          "rank": 54
         },
         {
           "name": "Muse Ember 1.1 (Max)",
           "score": 37.0874483926278,
-          "rank": 45
+          "rank": 55
         },
         {
           "name": "MiniMax-M4 (Low)",
           "score": 36.8818465772362,
-          "rank": 46
+          "rank": 56
         },
         {
           "name": "Mistral 5 Flash (Max)",
           "score": 36.6653457101621,
-          "rank": 47
+          "rank": 57
         },
         {
           "name": "Step 5",
           "score": 36.4501055933518,
-          "rank": 48
+          "rank": 58
         },
         {
           "name": "Muse Wonder (High)",
           "score": 36.1362584986098,
-          "rank": 49
+          "rank": 59
         },
         {
           "name": "Gemini 4 Hydrogen (Medium)",
           "score": 35.9804283726483,
-          "rank": 50
+          "rank": 60
         },
         {
           "name": "GPT-6.2 Sol (Low)",
           "score": 35.9125644548588,
-          "rank": 51
+          "rank": 61
         },
         {
           "name": "DeepSeek V4.1 Flash 1214 (High)",
           "score": 35.5895500632918,
-          "rank": 52
+          "rank": 62
+        },
+        {
+          "name": "Muse Ember 1.1 (Xhigh)",
+          "score": 35.4377932903747,
+          "rank": 63
         },
         {
           "name": "Amazon Ergo",
           "score": 34.830384422829,
-          "rank": 53
+          "rank": 64
         },
         {
           "name": "Claude Haiku 5.5 (Max)",
           "score": 34.0514162343535,
-          "rank": 54
+          "rank": 65
         },
         {
           "name": "Grok 4.7 (Xhigh)",
           "score": 34.0058304066585,
-          "rank": 55
+          "rank": 66
         },
         {
           "name": "GPT-6.1 Terra (Medium)",
           "score": 33.6983098706993,
-          "rank": 56
+          "rank": 67
+        },
+        {
+          "name": "Muse Ember 1.1 (High)",
+          "score": 33.5740437145038,
+          "rank": 68
         },
         {
           "name": "Grok 4.7 (High)",
           "score": 33.307066149745,
-          "rank": 57
+          "rank": 69
         },
         {
           "name": "Mistral 5 Nano (Max)",
           "score": 33.2797757887012,
-          "rank": 58
+          "rank": 70
         },
         {
           "name": "Tencent Hy4",
           "score": 32.2165328078716,
-          "rank": 59
+          "rank": 71
         },
         {
           "name": "Claude Opus 5.5 (Low, Default Fallback)",
           "score": 31.7665146569328,
-          "rank": 60
+          "rank": 72
         },
         {
           "name": "DeepSeek V4.1 Flash 1017 (Max)",
           "score": 31.2285995998336,
-          "rank": 61
+          "rank": 73
         },
         {
           "name": "Claude Haiku 5.5 (Xhigh)",
           "score": 31.206458614232,
-          "rank": 62
+          "rank": 74
         },
         {
           "name": "Muse Glimmer 1.5 (Xhigh)",
           "score": 30.9563487396769,
-          "rank": 63
+          "rank": 75
         },
         {
           "name": "Ling 3.2 Flash",
           "score": 29.4666538313415,
-          "rank": 64
+          "rank": 76
         },
         {
           "name": "ERNIE 5.5 Flash Preview",
           "score": 28.9112183936716,
-          "rank": 65
+          "rank": 77
         },
         {
           "name": "GPT-6.1 Terra (Non-reasoning)",
           "score": 28.2089352768765,
-          "rank": 66
+          "rank": 78
         },
         {
           "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
           "score": 27.8701246680907,
-          "rank": 67
+          "rank": 79
         },
         {
           "name": "Grok 4.7 (Low)",
           "score": 27.8133482552854,
-          "rank": 68
+          "rank": 80
         },
         {
           "name": "Inkling 2 Small",
           "score": 27.7608015824852,
-          "rank": 69
+          "rank": 81
         },
         {
           "name": "MiMo-V2.6-Pro",
           "score": 27.4263502861891,
-          "rank": 70
+          "rank": 82
         },
         {
           "name": "GLM-5.4 (Low)",
           "score": 26.548212711893,
-          "rank": 71
+          "rank": 83
         },
         {
           "name": "Claude Haiku 5.5 (High)",
           "score": 26.2634377735964,
-          "rank": 72
+          "rank": 84
         },
         {
           "name": "GLM-5.3-Flash (Max)",
           "score": 25.8963797387377,
-          "rank": 73
+          "rank": 85
         },
         {
           "name": "Gemini Helium (Low)",
           "score": 25.1091515509855,
-          "rank": 74
+          "rank": 86
         },
         {
           "name": "GPT-6.1 Terra (Low)",
           "score": 25.0242179884643,
-          "rank": 75
+          "rank": 87
         },
         {
           "name": "Mistral Large 4 (High)",
           "score": 24.4039183130241,
-          "rank": 76
+          "rank": 88
         },
         {
           "name": "GPT-6 Luna (Max)",
           "score": 24.3862418614957,
-          "rank": 77
+          "rank": 89
         },
         {
           "name": "Qwen4 35B A3B (Xhigh)",
           "score": 23.9178322499536,
-          "rank": 78
+          "rank": 90
         },
         {
           "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
           "score": 23.0915454560917,
-          "rank": 79
+          "rank": 91
         },
         {
           "name": "Solar Mini 4.5",
           "score": 22.7055688308911,
-          "rank": 80
+          "rank": 92
         },
         {
           "name": "Tencent Hy4 Flash",
           "score": 22.2505986690725,
-          "rank": 81
+          "rank": 93
         },
         {
           "name": "Claude Haiku 5.5 (Medium)",
           "score": 22.1049688065803,
-          "rank": 82
+          "rank": 94
         },
         {
           "name": "Gemini 4 Hydrogen (Low)",
           "score": 22.0302924315659,
-          "rank": 83
+          "rank": 95
         },
         {
           "name": "Gemini Helium (Minimal)",
           "score": 20.878648602724,
-          "rank": 84
+          "rank": 96
         },
         {
           "name": "GPT-6 Luna (Xhigh)",
           "score": 20.5705904258077,
-          "rank": 85
+          "rank": 97
         },
         {
           "name": "Inkling 2 Mini",
           "score": 19.0080106895478,
-          "rank": 86
+          "rank": 98
         },
         {
           "name": "GPT-6 Luna (High)",
           "score": 18.7714935364878,
-          "rank": 87
+          "rank": 99
         },
         {
           "name": "Claude Haiku 5.5 (Low)",
           "score": 17.1695616775473,
-          "rank": 88
+          "rank": 100
         },
         {
           "name": "GPT-6 Luna (Medium)",
           "score": 16.2768997184439,
-          "rank": 89
+          "rank": 101
         },
         {
           "name": "Beam 1.0",
           "score": 15.3987763518086,
-          "rank": 90
+          "rank": 102
         },
         {
           "name": "Qwen4 35B A3B (Non-reasoning)",
           "score": 14.0167244654815,
-          "rank": 91
+          "rank": 103
         },
         {
           "name": "Nemotron 3.5 Super VL",
           "score": 12.5096467208245,
-          "rank": 92
+          "rank": 104
         },
         {
           "name": "GPT-6 Luna (Non-reasoning)",
           "score": 8.99641589286335,
-          "rank": 93
+          "rank": 105
         },
         {
           "name": "GPT-6 Luna (Low)",
           "score": 8.92492523894711,
-          "rank": 94
+          "rank": 106
         },
         {
           "name": "Muse Glimmer (High)",
           "score": 6.06190459558912,
-          "rank": 95
+          "rank": 107
         },
         {
           "name": "Command A+",
           "score": 5.90826133642644,
-          "rank": 96
+          "rank": 108
         },
         {
           "name": "North Mini Code",
           "score": 3.27174433134254,
-          "rank": 97
+          "rank": 109
         }
       ],
       "ranking_scope": "全部有官方分數的模型及設定",
@@ -1074,332 +1219,382 @@
       "link": "https://artificialanalysis.ai/agents/coding-agents#coding-agents-index",
       "source": "Artificial Analysis",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:22",
+      "scraped_at": "2026-12-22 09:29:49",
       "rankings": [
+        {
+          "name": "Claude Code - Claude Opus 5.6 (Max, Default Fallback)",
+          "score": 59.7972770717932,
+          "rank": 1
+        },
+        {
+          "name": "Claude Code - Claude Opus 5.6 (Xhigh, Default Fallback)",
+          "score": 59.7458824807212,
+          "rank": 2
+        },
+        {
+          "name": "Claude Code - Claude Opus 5.6 (High, Default Fallback)",
+          "score": 58.714458564135995,
+          "rank": 3
+        },
         {
           "name": "Antigravity CLI - Gemini 4 Neon (Xhigh)",
           "score": 58.639559302704505,
-          "rank": 1
+          "rank": 4
         },
         {
           "name": "Claude Code - Claude Fable 5.2 (Xhigh, Default Fallback)",
           "score": 58.4719045291626,
-          "rank": 2
+          "rank": 5
         },
         {
           "name": "Claude Code - Claude Fable 5.2 (High, Default Fallback)",
           "score": 58.2357078853046,
-          "rank": 3
+          "rank": 6
         },
         {
           "name": "Claude Code - Claude Opus 5.5 (Max, Default Fallback)",
           "score": 58.158632290648406,
-          "rank": 4
+          "rank": 7
+        },
+        {
+          "name": "Claude Code - Claude Opus 5.6 (Medium, Default Fallback)",
+          "score": 57.6145652764201,
+          "rank": 8
+        },
+        {
+          "name": "Claude Code - Claude Opus 5.6 (Low, Default Fallback)",
+          "score": 57.4741663951342,
+          "rank": 9
+        },
+        {
+          "name": "Claude Code - Claude Sonnet 5.6 (Max, Default Fallback)",
+          "score": 57.2853668404475,
+          "rank": 10
+        },
+        {
+          "name": "Claude Code - Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+          "score": 57.1679493863365,
+          "rank": 11
         },
         {
           "name": "Claude Code - Claude Sonnet 5.5 (Max, Default Fallback)",
           "score": 56.3314945150429,
-          "rank": 5
+          "rank": 12
         },
         {
           "name": "Claude Code - Claude Fable 5.2 (Max, Default Fallback)",
           "score": 55.7395478983382,
-          "rank": 6
+          "rank": 13
         },
         {
           "name": "Antigravity CLI - Gemini 4 Carbon (High)",
           "score": 55.465927826653605,
-          "rank": 7
+          "rank": 14
         },
         {
           "name": "Codex - GPT-6.3 Astra (Max)",
           "score": 55.2875931356577,
-          "rank": 8
+          "rank": 15
         },
         {
           "name": "Antigravity CLI - Gemini 4 Neon (High)",
           "score": 55.1578505484957,
-          "rank": 9
+          "rank": 16
         },
         {
           "name": "Muse Code - Muse Wonder Full (Max)",
           "score": 54.477460356250695,
-          "rank": 10
+          "rank": 17
         },
         {
           "name": "Codex - GPT-6.3 Astra (Xhigh)",
           "score": 53.616106495058105,
-          "rank": 11
+          "rank": 18
+        },
+        {
+          "name": "Claude Code - Claude Sonnet 5.6 (High, Default Fallback)",
+          "score": 53.605715216683,
+          "rank": 19
         },
         {
           "name": "Codex - GPT-6.3 Astra (High)",
           "score": 53.578635005973695,
-          "rank": 12
+          "rank": 20
         },
         {
           "name": "GitHub Copilot - MAI Code 2.1 (Max)",
           "score": 53.4983471814923,
-          "rank": 13
+          "rank": 21
         },
         {
           "name": "Codex - GPT-6.2 Astra (Max)",
           "score": 53.470227815792306,
-          "rank": 14
+          "rank": 22
         },
         {
           "name": "Codex - GPT-6.2 Astra (Xhigh)",
           "score": 53.121247963506,
-          "rank": 15
+          "rank": 23
         },
         {
           "name": "Codex - GPT-6 Astra (Max)",
           "score": 53.0999198979038,
-          "rank": 16
+          "rank": 24
         },
         {
           "name": "Claude Code - Claude Fable 5.2 (Medium, Default Fallback)",
           "score": 53.04187058759639,
-          "rank": 17
+          "rank": 25
         },
         {
           "name": "Claude Code - Claude Fable 5.1 (Max, Default Fallback)",
           "score": 52.489956554795306,
-          "rank": 18
+          "rank": 26
         },
         {
           "name": "Antigravity CLI - Gemini 4 Hydrogen (Xhigh)",
           "score": 52.31665933528839,
-          "rank": 19
+          "rank": 27
         },
         {
           "name": "Codex - GPT-6.2 Astra (High)",
           "score": 52.2778597806017,
-          "rank": 20
+          "rank": 28
         },
         {
           "name": "Codex - GPT-6.1 Sol (Max)",
           "score": 52.159890300858,
-          "rank": 21
+          "rank": 29
         },
         {
           "name": "Claude Code - SubQ Savant 1.5",
           "score": 51.2576110568046,
-          "rank": 22
+          "rank": 30
         },
         {
           "name": "Antigravity CLI - Gemini 4 Hydrogen (High)",
           "score": 50.409854730096704,
-          "rank": 23
+          "rank": 31
+        },
+        {
+          "name": "Claude Code - Claude Sonnet 5.6 (Medium, Default Fallback)",
+          "score": 50.226058976865495,
+          "rank": 32
         },
         {
           "name": "Antigravity CLI - Gemini Helium (Xhigh)",
           "score": 50.1167394373846,
-          "rank": 24
+          "rank": 33
         },
         {
           "name": "Codex - GPT-6.3 Astra (Medium)",
           "score": 49.9572059302704,
-          "rank": 25
+          "rank": 34
         },
         {
           "name": "Codex - GPT-6.2 Sol (Xhigh)",
           "score": 49.7854108287173,
-          "rank": 26
+          "rank": 35
         },
         {
           "name": "Codex - GPT-6.2 Astra (Medium)",
           "score": 49.0562984685565,
-          "rank": 27
+          "rank": 36
         },
         {
           "name": "DSH - DeepSeek V4.1 Flash 1214 (Max)",
           "score": 48.9892345497991,
-          "rank": 28
+          "rank": 37
         },
         {
           "name": "Codex - GPT-6.1 Terra (Max)",
           "score": 48.6481600955794,
-          "rank": 29
+          "rank": 38
         },
         {
           "name": "Kimi Code CLI - Kimi K3.1 Pro",
           "score": 48.638030574562805,
-          "rank": 30
+          "rank": 39
         },
         {
           "name": "Codex - GPT-6.2 Sol (Max)",
           "score": 48.6171442923862,
-          "rank": 31
+          "rank": 40
+        },
+        {
+          "name": "Claude Code - Claude Sonnet 5.6 (Low, Default Fallback)",
+          "score": 48.488712392744596,
+          "rank": 41
         },
         {
           "name": "Claude Code - Claude Fable 5.2 (Low, Default Fallback)",
           "score": 47.962684913652694,
-          "rank": 32
+          "rank": 42
         },
         {
           "name": "Codex - GPT-6.2 Sol (High)",
           "score": 47.455238405561,
-          "rank": 33
+          "rank": 43
         },
         {
           "name": "Antigravity CLI - Gemini Helium (High)",
           "score": 46.8800048875855,
-          "rank": 34
+          "rank": 44
         },
         {
           "name": "Claude Code - Claude Opus 5.5 (Medium, Default Fallback)",
           "score": 46.8391186054089,
-          "rank": 35
+          "rank": 45
         },
         {
           "name": "DSH - DeepSeek V4.1 Flash 1214 (High)",
           "score": 46.5357966764418,
-          "rank": 36
+          "rank": 46
         },
         {
           "name": "Muse Code - Muse Ember 1.1 (Max)",
           "score": 45.9441226783969,
-          "rank": 37
+          "rank": 47
         },
         {
           "name": "Antigravity CLI - Gemini 4 Argon (High)",
           "score": 45.4992429673075,
-          "rank": 38
+          "rank": 48
         },
         {
           "name": "Codex - GPT-6.2 Sol (Medium)",
           "score": 45.3516511893125,
-          "rank": 39
+          "rank": 49
         },
         {
           "name": "Muse Code - Muse Wonder (Max)",
           "score": 44.475184642120105,
-          "rank": 40
+          "rank": 50
         },
         {
           "name": "Mistral Vibe - Mistral 5 Flash (Max)",
           "score": 43.0699790919952,
-          "rank": 41
+          "rank": 51
         },
         {
           "name": "Grok Build - Grok 4.7 (Xhigh)",
           "score": 41.6396947974367,
-          "rank": 42
+          "rank": 52
         },
         {
           "name": "Mistral Vibe - Mistral Large 4 (High)",
           "score": 40.5885380688606,
-          "rank": 43
+          "rank": 53
         },
         {
           "name": "OpenCode - GLM-5.3 (Max)",
           "score": 40.117560280221596,
-          "rank": 44
+          "rank": 54
         },
         {
           "name": "Muse Code - Muse Ember (Max)",
           "score": 39.6886187140219,
-          "rank": 45
+          "rank": 55
         },
         {
           "name": "Kimi Code CLI - Kimi K3.1 Pro (High)",
           "score": 39.070087161942,
-          "rank": 46
+          "rank": 56
         },
         {
           "name": "GitHub Copilot - MAI Code 2",
           "score": 38.964939991311,
-          "rank": 47
+          "rank": 57
         },
         {
           "name": "Codex - GPT-6.2 Sol (Low)",
           "score": 37.1599956554795,
-          "rank": 48
+          "rank": 58
         },
         {
           "name": "DSH - DeepSeek V4.1 Flash 1017 (Max)",
           "score": 36.8337115781471,
-          "rank": 49
+          "rank": 59
         },
         {
           "name": "ZCode - GLM-5.3-Flash (Max)",
           "score": 36.8214624742044,
-          "rank": 50
+          "rank": 60
         },
         {
           "name": "Muse Code - Muse Spark 1.3 (Max)",
           "score": 36.7706495058108,
-          "rank": 51
+          "rank": 61
         },
         {
           "name": "Claude Code - Step 5 Preview",
           "score": 35.7861713913327,
-          "rank": 52
+          "rank": 62
         },
         {
           "name": "Muse Code - Muse Glimmer 1.5 (Xhigh)",
           "score": 35.7851900727707,
-          "rank": 53
+          "rank": 63
         },
         {
           "name": "Codex - GPT-6.2 Astra (Low)",
           "score": 35.578306180080396,
-          "rank": 54
+          "rank": 64
         },
         {
           "name": "Claude Code - ERNIE 5.5 Flash Preview",
           "score": 34.3735934614967,
-          "rank": 55
+          "rank": 65
         },
         {
           "name": "Codex - GPT-6.3 Astra (Low)",
           "score": 34.3639114260888,
-          "rank": 56
+          "rank": 66
         },
         {
           "name": "Antigravity CLI - Gemini Helium (Medium)",
           "score": 33.7893803627675,
-          "rank": 57
+          "rank": 67
         },
         {
           "name": "Claude Code - Qwen3.8 Max",
           "score": 32.7277079939177,
-          "rank": 58
+          "rank": 68
         },
         {
           "name": "Mistral Vibe - Mistral 5 Nano (Max)",
           "score": 31.2695204735528,
-          "rank": 59
+          "rank": 69
         },
         {
           "name": "Mistral Vibe - Mistral Large 4 (Medium)",
           "score": 29.6112186379928,
-          "rank": 60
+          "rank": 70
         },
         {
           "name": "Claude Code - Claude Haiku 5.5 (Max)",
           "score": 29.5910380688606,
-          "rank": 61
+          "rank": 71
         },
         {
           "name": "Claude Code - Claude Sonnet 5.5 (Medium, Default Fallback)",
           "score": 29.4875293255132,
-          "rank": 62
+          "rank": 72
         },
         {
           "name": "Codex - GPT-6 Luna (Max)",
           "score": 25.893788421853,
-          "rank": 63
+          "rank": 73
         },
         {
           "name": "Mirror - Beam 1.0",
           "score": 15.4770250896058,
-          "rank": 64
+          "rank": 74
         },
         {
           "name": "Antigravity CLI - Gemini Helium (Low)",
           "score": 13.7695576735093,
-          "rank": 65
+          "rank": 75
         }
       ],
       "ranking_scope": "全部有官方分數的代理／模型組合及設定（不包括 Router models）",
@@ -1411,308 +1606,385 @@
       "link": "https://ezone.hk/article/20068032/%E5%94%94%E4%BD%BF%E9%80%90%E5%80%8B-AI-%E9%96%8B-App-%E6%97%A5%E6%9C%AC-GMO-%E5%A4%A9%E7%A7%A4-AI-%E4%B8%80%E6%AC%A1%E9%81%8E%E6%AF%94%E8%BC%83-ChatGPT-Claude-Gemini-%E5%85%8D%E8%B2%BB%E6%95%99%E5%AD%B8",
       "source": "E-zone",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:23"
+      "scraped_at": "2026-12-22 09:29:51"
     },
     {
       "title": "iPhone 18 模型機傳取消藥丸形凸起｜鏡頭設計與 11 月版本不同　傳 2027 年春季登場",
       "link": "https://ezone.hk/article/20125396/iPhone-18-%E6%A8%A1%E5%9E%8B%E6%A9%9F%E5%82%B3%E5%8F%96%E6%B6%88%E8%97%A5%E4%B8%B8%E5%BD%A2%E5%87%B8%E8%B5%B7-%E9%8F%A1%E9%A0%AD%E8%A8%AD%E8%A8%88%E8%88%87-11-%E6%9C%88%E7%89%88%E6%9C%AC%E4%B8%8D%E5%90%8C-%E5%82%B3-2027-%E5%B9%B4%E6%98%A5%E5%AD%A3%E7%99%BB%E5%A0%B4",
       "source": "E-zone",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:23"
+      "scraped_at": "2026-12-22 09:29:51"
     },
     {
       "title": "RTINGS 揭四大電視品牌韌體內有「RTINGS」字眼｜LG 疑認得抖動測試圖案　LG 有回應",
       "link": "https://ezone.hk/article/20125690/RTINGS-%E6%8F%AD%E5%9B%9B%E5%A4%A7%E9%9B%BB%E8%A6%96%E5%93%81%E7%89%8C%E9%9F%8C%E9%AB%94%E5%85%A7%E6%9C%89-RTINGS-%E5%AD%97%E7%9C%BC-LG-%E7%96%91%E8%AA%8D%E5%BE%97%E6%8A%96%E5%8B%95%E6%B8%AC%E8%A9%A6%E5%9C%96%E6%A1%88-LG-%E6%9C%89%E5%9B%9E%E6%87%89",
       "source": "E-zone",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:23"
+      "scraped_at": "2026-12-22 09:29:51"
     },
     {
       "title": "iPhone 兩大私隱防線曾失守！App 毋須獲授權都可偷開鏡頭 研究員成功繞過權限兼綠燈提示",
       "link": "https://ezone.hk/article/20125575/iPhone-%E5%85%A9%E5%A4%A7%E7%A7%81%E9%9A%B1%E9%98%B2%E7%B7%9A%E6%9B%BE%E5%A4%B1%E5%AE%88-App-%E6%AF%8B%E9%A0%88%E7%8D%B2%E6%8E%88%E6%AC%8A%E9%83%BD%E5%8F%AF%E5%81%B7%E9%96%8B%E9%8F%A1%E9%A0%AD-%E7%A0%94%E7%A9%B6%E5%93%A1%E6%88%90%E5%8A%9F%E7%B9%9E%E9%81%8E%E6%AC%8A%E9%99%90%E5%85%BC%E7%B6%A0%E7%87%88%E6%8F%90%E7%A4%BA",
       "source": "E-zone",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:23"
+      "scraped_at": "2026-12-22 09:29:51"
     },
     {
-      "title": "Apple 發佈 iOS 27.3.1　同批推出多項系統安全更新",
+      "title": "227 種實用工具離線處理　原價 US $0.99《LocalToolbox》限時免費",
+      "link": "https://www.newmobilelife.com/2026/12/22/localtoolbox-offline-tools-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb-3/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "WhatsApp 測試電郵通知未送達訊息與來電　提醒離線期間未接通話",
+      "link": "https://www.newmobilelife.com/2026/12/22/whatsapp-testing-email-notifications-missed-messages/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Apple 推出 iPadOS 17.7.12　三款舊 iPad 可升級",
+      "link": "https://www.newmobilelife.com/2026/12/22/ipados-17712-security-update/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Apple 及 Samsung 也下調 2027 摺疊手機出貨目標　需求轉弱難大幅增長",
+      "link": "https://www.newmobilelife.com/2026/12/22/foldable-shipment-cut/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Google 整理 2026 年 70 個 AI 技巧與提示詞　涵蓋 Gemini 搜尋與日常工具",
+      "link": "https://www.newmobilelife.com/2026/12/22/google-ai-tips-2026/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "OpenAI 推出 GPT-6.2 Cyber 及 Daybreak　網絡安全關鍵模型",
+      "link": "https://www.newmobilelife.com/2026/12/22/openai-gpt-62-cyber-daybreak/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Meta 推出 Muse Network　個人 AI 代理可互相協調晚餐安排",
+      "link": "https://www.newmobilelife.com/2026/12/22/meta-launches-muse-network/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Anthropic 發佈 Claude Opus 5.6 與 Sonnet 5.6　即日起用量限時提升最高 2 倍",
+      "link": "https://www.newmobilelife.com/2026/12/22/anthropic-claude-opus-sonnet-new-models/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Apple 推出 macOS Golden Gate 27.3.1　同步向三個舊版本發佈保安更新",
+      "link": "https://www.newmobilelife.com/2026/12/22/apple-releases-macos-27-3-1/",
+      "source": "NewMobileLife",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Apple 發佈 iOS 27.3.1　修復私隱與安全漏洞",
       "link": "https://www.newmobilelife.com/2026/12/22/apple-releases-ios-security-update/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:52"
     },
     {
       "title": "一鍵合併分割簽署文件　原價 US $0.99《Local PDF》限時免費",
       "link": "https://www.newmobilelife.com/2026/12/22/local-pdf-merge-split-sign-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:52"
     },
     {
       "title": "Google Antigravity 登陸 Android 和 iPhone　手機上管理 Agent 與批准工作",
       "link": "https://www.newmobilelife.com/2026/12/22/google-antigravity-mobile-app/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:52"
     },
     {
       "title": "照片影片加時間水印　原價 US $0.99《DateLens》限時免費",
       "link": "https://www.newmobilelife.com/2026/12/22/datelens-timestamp-camera-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:52"
     },
     {
       "title": "【PC/Mac】向地府 BOSS 胡出超高番數　《我在地府打麻將》限時免費",
       "link": "https://www.newmobilelife.com/2026/12/22/%e6%88%91%e5%9c%a8%e5%9c%b0%e5%ba%9c%e6%89%93%e9%ba%bb%e5%b0%87-%e9%99%90%e6%99%82%e5%85%8d%e8%b2%bb/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:52"
     },
     {
       "title": "OpenAI 推出 Voyager　GPT-Ada 設計晶片與遊戲世界",
       "link": "https://www.newmobilelife.com/2026/12/22/openai-voyager-gpt-ada/",
       "source": "NewMobileLife",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:52"
+    },
+    {
+      "title": "Grok Bot 登陸 CarPlay 只限付費用戶在車內語音交辦",
+      "link": "https://unwire.hk/2026/12/22/grok-bot-carplay/life-tech/auto/",
+      "source": "Unwire.hk",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:53"
+    },
+    {
+      "title": "Google 推出 Antigravity 手機版 香港用戶可遙距指揮 AI 寫程式",
+      "link": "https://unwire.hk/2026/12/22/google-antigravity-mobile-app-remote-agents-hong-kong/ai/",
+      "source": "Unwire.hk",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:53"
+    },
+    {
+      "title": "上海清退無證網約車　乘客即苦等 1 小時仍未有車　傳聞被封帳戶恢復接單",
+      "link": "https://unwire.hk/2026/12/22/shanghai-ride-hailing-rules-hongqiao-passenger-delays/life-tech/smartcity/",
+      "source": "Unwire.hk",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:53"
+    },
+    {
+      "title": "Claude 推出 Opus、Sonnet 5.6 免費網頁版預設升級",
+      "link": "https://unwire.hk/2026/12/22/claude-opus-sonnet-5-6-api-holiday/ai/",
+      "source": "Unwire.hk",
+      "category": "科技",
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "Booking.com 驗證服務商遭入侵 護照及身份證資料恐外洩",
       "link": "https://unwire.hk/2026/12/22/booking-com-identity-verification-data-breach/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "有人稱用 ChatGPT 20 分鐘仿製賽車遊戲 原作者擬離行",
       "link": "https://unwire.hk/2026/12/22/rozz-games-chatgpt-racing-game-clone/game-channel/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "IKEA 評論服務商遭入侵 新加坡部分顧客電郵及訂單編號外洩",
       "link": "https://unwire.hk/2026/12/22/ikea-yotpo-singapore-data-breach-order-numbers/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "陳奕迅錄音騷觀眾微型相機偷拍 被請離場報警格式化記憶卡",
       "link": "https://unwire.hk/2026/12/21/eason-chan-recording-show-mini-camera-ban/movie-2/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【教學】沉悶 Excel 一鍵變實用 App：Google Sheets Canvas 一鍵製作手機 App 級互動資料庫",
       "link": "https://unwire.hk/2026/12/21/google-sheets-create-a-canvas/ai/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "Grok虛擬Mac變抽盲盒 有人抽到M5 Pro謝馬斯克",
       "link": "https://unwire.hk/2026/12/21/grok-build-macos-cloud-vm-beta/notebook/mac-os/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "港元穩定幣「滙豐 RedCoin」進駐日常 PayMe 夾錢順便解鎖 PayMeow 造型兼賺穩定幣券",
       "link": "https://unwire.hk/2026/12/21/payme-hsbc-redcoin-lulu-pig/life-tech/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "證監會：13家券商涉未授權交易 凍結2815萬元所得",
       "link": "https://unwire.hk/2026/12/21/%e8%ad%89%e7%9b%a3%e6%9c%83%ef%bc%9a13%e5%ae%b6%e5%88%b8%e5%95%86%e6%b6%89%e6%9c%aa%e6%8e%88%e6%ac%8a%e4%ba%a4%e6%98%93-%e5%87%8d%e7%b5%902815%e8%90%ac%e5%85%83%e6%89%80%e5%be%97/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "美資安公司：香港1100宗AI攻擊工具伺服器偵測 全球第二僅次美國",
       "link": "https://unwire.hk/2026/12/21/censys-hong-kong-ai-attack-tool-detections/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "微軟力推8GB Windows 11筆電 稱多工快40% 網民唔買賬",
       "link": "https://unwire.hk/2026/12/21/microsoft-windows-11-8gb-laptop-multitasking-test/software/windows-11/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "中國2026年度字詞揭曉 國內字「智」國內詞「詞元Token」",
       "link": "https://unwire.hk/2026/12/21/china-2026-chinese-word-of-year-token/ai/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "任天堂無損壓縮專利申請公開 擬用 AI 縮小遊戲檔案",
       "link": "https://unwire.hk/2026/12/21/nintendo-neural-compression/game-channel/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "據報金管局下令全港銀行即時驗身 防AI網攻兼備戰量子破解",
       "link": "https://unwire.hk/2026/12/21/hkma-hong-kong-bank-cybersecurity-post-quantum/tech-secure/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "GeForce NOW 擬加兩項 HDR10+ 遊戲畫面隨場景及環境光調整",
       "link": "https://unwire.hk/2026/12/21/geforce-now-hdr10-plus-gaming-adaptive/game-channel/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "PS6 與新 Xbox 或 2027 年底前後公布 玩家或要等到 2028 年才買到",
       "link": "https://unwire.hk/2026/12/21/ps6-project-helix-price/game-channel/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "吞電池麵條靠消化液發電 一條供電心臟起搏器 18 日",
       "link": "https://unwire.hk/2026/12/21/fudan-edible-battery-noodle-implants/life-tech/health/",
       "source": "Unwire.hk",
       "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
-    },
-    {
-      "title": "小米 17 Ultra 奪 PetaPixel 年度手機 實體按鍵手柄獲讚",
-      "link": "https://unwire.hk/2026/12/21/xiaomi-17-ultra-petapixel-smartphone-award/mobile-phone/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
-    },
-    {
-      "title": "Bill Gates 「兩年白領論」其實一點都不恐佈",
-      "link": "https://unwire.hk/2026/12/21/bill-gates-5/column/yanthought/",
-      "source": "Unwire.hk",
-      "category": "科技",
-      "scraped_at": "2026-12-22 03:03:25"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【香港航空直飛新潟】相隔7年再有直航！香港航空2027年復活節開辦新潟包機航班",
       "link": "https://flyday.hk/hong-kong-airlines-news",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【大灣區航空日本優惠】福岡散貨跳樓價！來回福岡連稅1千6起！包20kg行李！",
       "link": "https://flyday.hk/greater-bay-airlines-japan-promotions",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【廣島機場】4月起國際線新增設施費，每位約HK$122！3月完成大型擴建、免稅店增至3倍",
       "link": "https://flyday.hk/%E5%BB%A3%E5%B3%B6%E6%A9%9F%E5%A0%B4-%E5%B0%87%E9%80%B2%E8%A1%8C32%E5%B9%B4%E4%BE%86%E6%9C%80%E5%A4%A7%E8%A6%8F%E6%A8%A1%E6%93%B4%E5%BB%BA",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【HK Express 越南優惠】單程飛峴港 河內 富國島只需$68起！明年6月30日前出發！",
       "link": "https://flyday.hk/hk-express-vietnam-promotion",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【國泰航空澳洲優惠】直航澳洲平飛！來回悉尼、墨爾本連稅4千8起！",
       "link": "https://flyday.hk/cathay-pacific-australia-promotions",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【熱海海上花火大會2026】全年舉辦15場 即睇時間表、交通及介紹｜東京靜岡出發超方便",
       "link": "https://flyday.hk/atamide-hanabi",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "【Klook日本滑雪優惠】逢星期日12點搶1,000日圓消費券！北海道/白馬/越後湯澤滑雪團＋指定冬日產品9折",
       "link": "https://flyday.hk/klook-jp-ski-activity",
       "source": "FlyDayhk",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "抵呀！連稅千六飛福岡！包20kg寄艙行李！明年1月至2月出發！香港飛福岡來回連稅只需$1,662起 – 大灣區航空 (優惠至12月24日)",
       "link": "https://www.meethk.com/166793/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "越南限時優惠！明年6月30日前出發！香港飛峴港/富國島/河內單程只需$68起 – HK Express (優惠至12月23日)",
       "link": "https://www.meethk.com/166789/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "國泰直飛札幌！連稅4千3！明年5月31日前出發！香港飛札幌來回連稅只需$4,366起 – 國泰航空 (優惠至1月5日)",
       "link": "https://www.meethk.com/166701/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "國泰直飛澳洲！連稅4千8起！明年10月30日前出發！香港直飛悉尼、墨爾本來回連稅$4,848起 – 國泰航空 (優惠至12月21日)",
       "link": "https://www.meethk.com/166687/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "澳航直飛澳洲！連稅4千5起！明年11月10日前出發！包30kg寄艙行李！香港直飛悉尼、墨爾本來回連稅$4,506起 – 澳洲航空 (優惠至12月21日)",
       "link": "https://www.meethk.com/166737/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "連稅千三飛沖繩！明年1月份出發！香港飛沖繩來回連稅只需$1,300起，包20kg寄艙行李$1,460起 – 大灣區航空 (優惠至12月24日)",
       "link": "https://www.meethk.com/166716/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "國泰飛曼谷！連稅2千3！明年6月15日前出發！香港飛曼谷來回連稅只需$2,363起 – 國泰航空 (優惠至1月5日)",
       "link": "https://www.meethk.com/166678/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "連稅千六飛釜山！包15kg寄艙行李！明年2月至3月出發！凌晨機去晚機返！香港飛釜山來回連稅只需$1,617起 – EastarJet 易斯達航空 (優惠至12月22日)",
       "link": "https://www.meethk.com/166677/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     },
     {
       "title": "國泰飛台灣！連稅千六！明年3月31日前出發！香港飛台北、高雄來回連稅只需$1,613起 – 國泰航空 (優惠至1月8日)",
       "link": "https://www.meethk.com/166669/",
       "source": "MeetHK",
       "category": "旅遊",
-      "scraped_at": "2026-12-22 03:03:27"
+      "scraped_at": "2026-12-22 09:29:53"
     }
   ]
 }
